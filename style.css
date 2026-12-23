@@ -144,7 +144,7 @@ input:focus, select:focus { border-color: var(--sky); background-color: var(--ca
 .lbl { display: block; color: var(--muted); font-weight: 600; font-size: 14px; letter-spacing: .04em; text-transform: uppercase; }
 .lbl small { text-transform: none; letter-spacing: 0; margin-left: 6px; font-weight: 500; }
 input.bigscore { min-height: 84px; margin: 6px 0 4px; padding: 0 4px; border: 0; border-radius: 0; background: none; box-shadow: none; font: 800 64px var(--disp);
-  letter-spacing: -.03em; background-image: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+  letter-spacing: -.03em; background-image: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; caret-color: var(--teal); }
 input.bigscore:focus { background-color: transparent; box-shadow: none; border: 0; }
 input.bigscore::placeholder { -webkit-text-fill-color: #3b4a6e; color: #3b4a6e; }
 .range { --p: 50%; width: 100%; height: 34px; margin: 0; padding: 0; min-height: 0; background: transparent; border: 0; box-shadow: none; appearance: none; -webkit-appearance: none; cursor: pointer; }
@@ -273,7 +273,9 @@ main:focus { outline: none; }
 .cities ul { margin: 0; padding: 0 18px 8px; list-style: none; }
 .cities li { padding: 8px 0; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.4; }
 .cities li span { color: var(--muted); font-size: 13px; }
-.cities button { margin: 4px 18px 16px; padding: 9px 16px; border-radius: 999px; cursor: pointer; font: 700 14px var(--disp); color: var(--text); background: color-mix(in srgb, var(--teal) 16%, transparent); border: 1px solid color-mix(in srgb, var(--teal) 45%, transparent); }
+.cities button { margin: 4px 18px 16px; padding: 9px 16px; border-radius: 999px; cursor: pointer; font: 700 14px var(--disp); color: var(--text); background: color-mix(in srgb, var(--teal) 16%, transparent); border: 1px solid color-mix(in srgb, var(--teal) 45%, transparent); transition: transform .4s var(--spring), background .25s, border-color .25s; }
+.cities button:hover { background: color-mix(in srgb, var(--teal) 26%, transparent); border-color: var(--teal); }
+.cities button:active { transform: scale(.95); }
 .faqs { display: grid; gap: 10px; }
 .faqs p { margin: 0; padding: 0 18px 16px; color: #d3def5; font-size: 15.5px; line-height: 1.55; }
 
