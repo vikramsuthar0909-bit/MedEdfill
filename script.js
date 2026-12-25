@@ -199,11 +199,12 @@ window.MEDEDFILL_JOBS = {
   var COURSE = {
     MBBS: { label: "MBBS", color: "#fb7185", name: "MBBS" },
     BDS: { label: "Dental", color: "#38bdf8", name: "dental (BDS)" },
-    BAMS: { label: "BAMS", color: "#4ade80", name: "BAMS" },
-    BHMS: { label: "BHMS", color: "#a78bfa", name: "BHMS" }
+    BAMS: { label: "BAMS", color: "#34d399", name: "BAMS" },
+    BHMS: { label: "BHMS", color: "#818cf8", name: "BHMS" }
   };
   var TYPE_CLASS = { "Government": "t-gov", "GMERS": "t-gmers", "Municipal": "t-mun", "Private / Trust": "t-pvt" };
   var CAT_SHORT = { OPEN: "Open", EW: "EWS", SE: "SEBC", SC: "SC", ST: "ST" };
+  var QUOTA_ORDER = ["GQ", "LQ", "AQ", "MQ", "NQ"];
 
   var state = { tab: "colleges", course: "MBBS", cCourse: "ALL" };
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } return null; }
@@ -244,6 +245,42 @@ window.MEDEDFILL_JOBS = {
     p.style.setProperty("--bc", COURSE[course].color);
     return p;
   }
+  function latestOpenCutoff(c) {
+    var order = ["GQ", "MQ", "NQ", "LQ", "AQ"];
+    for (var i = 0; i < order.length; i++) {
+      var q = order[i];
+      var byYear = c.quotas[q];
+      if (!byYear) continue;
+      var years = Object.keys(byYear).sort().reverse();
+      for (var j = 0; j < years.length; j++) {
+        var cell = byYear[years[j]].OPEN;
+        if (cell && cell.score != null) return { quota: q, year: years[j], score: cell.score };
+      }
+    }
+    return null;
+  }
+  function hostOf(url) {
+    try { return new URL(url).hostname.replace(/^www./, ""); } catch (e) { return ""; }
+  }
+
+  /* ---------- header scroll glass state ---------- */
+  var hdr = $("hdr");
+  if (hdr) {
+    var onScroll = function () { hdr.classList.toggle("scrolled", window.scrollY > 18); };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* ---------- cursor-tracking Liquid Glass caustic spotlight ---------- */
+  if (!reduce && window.matchMedia && window.matchMedia("(hover: hover)").matches) {
+    document.addEventListener("pointermove", function (e) {
+      var target = e.target && e.target.closest ? e.target.closest(".glass-track") : null;
+      if (!target) return;
+      var r = target.getBoundingClientRect();
+      target.style.setProperty("--mx", (e.clientX - r.left) + "px");
+      target.style.setProperty("--my", (e.clientY - r.top) + "px");
+    }, { passive: true });
+  }
 
   /* ---------- course chips ---------- */
   function buildChips(container, withAll, onPick) {
@@ -254,7 +291,7 @@ window.MEDEDFILL_JOBS = {
       b.type = "button";
       b.setAttribute("data-v", v);
       b.setAttribute("aria-pressed", "false");
-      b.style.setProperty("--cc", v === "ALL" ? "#2dd4bf" : COURSE[v].color);
+      b.style.setProperty("--cc", v === "ALL" ? "#5eead4" : COURSE[v].color);
       b.appendChild(document.createTextNode(v === "ALL" ? "All" : COURSE[v].label));
       if (withAll) {
         var n = v === "ALL" ? colleges.length : colleges.filter(function (c) { return c.course === v; }).length;
@@ -273,7 +310,16 @@ window.MEDEDFILL_JOBS = {
   function paintShared() { sharedChips.forEach(function (c) { paintChips(c, state.course); }); }
 
   /* ---------- COLLEGES directory ---------- */
-  var cEls = { q: $("c-query"), type: $("c-type"), city: $("c-city"), list: $("clist"), showing: $("c-showing"), empty: $("c-empty"), chips: $("chips-colleges") };
+  var cEls = {
+    q: $("c-query"),
+    type: $("c-type"),
+    city: $("c-city"),
+    sort: $("c-sort"),
+    list: $("clist"),
+    showing: $("c-showing"),
+    empty: $("c-empty"),
+    chips: $("chips-colleges")
+  };
 
   function setupFilters() {
     var types = ["Government", "GMERS", "Municipal", "Private / Trust"];
@@ -288,12 +334,10 @@ window.MEDEDFILL_JOBS = {
 
   function cutoffTable(c) {
     var wrap = el("div", "cpad");
-    var quotaOrder = ["GQ", "LQ", "AQ", "MQ", "NQ"];
-    Object.keys(c.quotas).sort(function (a, b) { return quotaOrder.indexOf(a) - quotaOrder.indexOf(b); }).forEach(function (q) {
+    Object.keys(c.quotas).sort(function (a, b) { return QUOTA_ORDER.indexOf(a) - QUOTA_ORDER.indexOf(b); }).forEach(function (q) {
       var byYear = c.quotas[q];
       var years = Object.keys(byYear).sort().reverse();
-      var t = el("div", "qtitle", L.QUOTA_LABELS[q] || q);
-      wrap.appendChild(t);
+      wrap.appendChild(el("div", "qtitle", L.QUOTA_LABELS[q] || q));
       var table = el("table", "ctable");
       var thead = el("thead"), hr = el("tr");
       hr.appendChild(el("th", null, "Category"));
@@ -325,25 +369,45 @@ window.MEDEDFILL_JOBS = {
   }
 
   function collegeCard(c, i, animate) {
-    var li = el("li", "ccard" + (animate ? " enter" : ""));
+    var li = el("li", "ccard glass-track" + (animate ? " enter" : ""));
     li.style.setProperty("--cc", COURSE[c.course].color);
     li.style.setProperty("--i", Math.min(i, 12));
     var h = el("h3", "ch");
     var head = el("button", "chead");
     head.type = "button";
     head.setAttribute("aria-expanded", "false");
+
     var r1 = el("span", "r1");
     r1.appendChild(badge(c.type));
-    r1.appendChild(el("span", "city", c.city === "Other" ? "Gujarat" : c.city));
-    r1.appendChild(icon("chev", "i-chev"));
+    var citySpan = el("span", "city");
+    citySpan.textContent = c.city === "Other" ? "Gujarat" : c.city;
+    r1.appendChild(citySpan);
+    var chevWrap = el("span", "chev-wrap");
+    chevWrap.appendChild(icon("chev", "i-chev"));
+    r1.appendChild(chevWrap);
     head.appendChild(r1);
+
     head.appendChild(el("span", "cname", c.name));
+
+    var metaRow = el("span", "meta-row");
     var meta = el("span", "meta");
     meta.appendChild(coursePill(c.course));
-    meta.appendChild(el("span", null, c.code));
-    var quotaOrder = ["GQ", "LQ", "AQ", "MQ", "NQ"];
-    Object.keys(c.quotas).sort(function (a, b) { return quotaOrder.indexOf(a) - quotaOrder.indexOf(b); }).forEach(function (q) { meta.appendChild(el("span", "qchip", q)); });
-    head.appendChild(meta);
+    meta.appendChild(el("span", "code-chip", c.code));
+    Object.keys(c.quotas).sort(function (a, b) { return QUOTA_ORDER.indexOf(a) - QUOTA_ORDER.indexOf(b); }).forEach(function (q) {
+      meta.appendChild(el("span", "qchip", q));
+    });
+    metaRow.appendChild(meta);
+
+    var cut = latestOpenCutoff(c);
+    if (cut) {
+      var prev = el("span", "cutoff-preview");
+      prev.appendChild(el("small", null, cut.quota + " '" + String(cut.year).slice(-2)));
+      prev.appendChild(el("b", null, String(cut.score)));
+      prev.setAttribute("title", "Last " + cut.quota + " OPEN closing score (" + cut.year + ")");
+      metaRow.appendChild(prev);
+    }
+    head.appendChild(metaRow);
+
     h.appendChild(head);
     li.appendChild(h);
 
@@ -371,6 +435,19 @@ window.MEDEDFILL_JOBS = {
       if (q && (c.name + " " + c.city + " " + c.code).toLowerCase().indexOf(q) < 0) return false;
       return true;
     });
+    var sortMode = cEls.sort ? cEls.sort.value : "default";
+    if (sortMode === "high" || sortMode === "low") {
+      list = list.slice().sort(function (a, b) {
+        var ca = latestOpenCutoff(a), cb = latestOpenCutoff(b);
+        var sa = ca ? ca.score : -1, sb = cb ? cb.score : -1;
+        if (sa === -1 && sb === -1) return a.name.localeCompare(b.name);
+        if (sa === -1) return 1;
+        if (sb === -1) return -1;
+        return sortMode === "high" ? sb - sa : sa - sb;
+      });
+    } else if (sortMode === "name") {
+      list = list.slice().sort(function (a, b) { return a.name.localeCompare(b.name); });
+    }
     cEls.list.textContent = "";
     list.forEach(function (c, i) { cEls.list.appendChild(collegeCard(c, i, animate !== false)); });
     cEls.empty.hidden = list.length > 0;
@@ -383,12 +460,15 @@ window.MEDEDFILL_JOBS = {
   cEls.q.addEventListener("input", function () { clearTimeout(cDebounce); cDebounce = setTimeout(function () { renderColleges(false); }, 120); });
   cEls.type.addEventListener("change", function () { renderColleges(true); });
   cEls.city.addEventListener("change", function () { renderColleges(true); });
+  if (cEls.sort) cEls.sort.addEventListener("change", function () { renderColleges(true); });
 
   /* ---------- NEET matcher ---------- */
   var els = {
     score: $("score"), range: $("score-range"), category: $("category"), quota: $("quota"), query: $("query"),
     form: $("form"), error: $("form-error"), section: $("results-section"), summary: $("summary"),
-    results: $("results"), empty: $("empty"), showBelow: $("show-below")
+    results: $("results"), empty: $("empty"), showBelow: $("show-below"),
+    mOk: $("m-ok"), mClose: $("m-close"), mBelow: $("m-below"),
+    mOkN: $("m-ok-n"), mCloseN: $("m-close-n"), mBelowN: $("m-below-n")
   };
 
   function refreshQuotas() {
@@ -399,7 +479,7 @@ window.MEDEDFILL_JOBS = {
 
   function resultCard(r, i, animate) {
     var c = r.college;
-    var li = el("li", "ncard s-" + r.status + (animate ? " enter" : ""));
+    var li = el("li", "ncard glass-track s-" + r.status + (animate ? " enter" : ""));
     li.style.setProperty("--i", Math.min(i, 12));
     var r1 = el("div", "r1");
     r1.appendChild(badge(c.type));
@@ -445,9 +525,21 @@ window.MEDEDFILL_JOBS = {
     var all = L.search(colleges, { course: state.course, score: score, category: els.category.value, quota: els.quota.value, query: els.query.value });
     var elig = all.filter(function (r) { return r.status === "eligible"; }).length;
     var close = all.filter(function (r) { return r.status === "close"; }).length;
+    var below = all.length - elig - close;
+    var total = all.length || 1;
     var shown = els.showBelow.checked ? all : all.filter(function (r) { return r.status !== "below"; });
+
     els.section.hidden = false;
     els.summary.textContent = elig + " eligible · " + close + " close · " + all.length + " " + COURSE[state.course].label + " colleges at " + score;
+    if (els.mOk) {
+      els.mOk.style.width = (elig / total * 100) + "%";
+      els.mClose.style.width = (close / total * 100) + "%";
+      els.mBelow.style.width = (below / total * 100) + "%";
+      els.mOkN.textContent = String(elig);
+      els.mCloseN.textContent = String(close);
+      els.mBelowN.textContent = String(below);
+    }
+
     els.results.textContent = "";
     shown.forEach(function (r, i) { els.results.appendChild(resultCard(r, i, animate === true)); });
     els.empty.hidden = shown.length > 0;
@@ -458,28 +550,52 @@ window.MEDEDFILL_JOBS = {
     }
   }
 
+  var presetBtns = Array.prototype.slice.call(document.querySelectorAll(".preset[data-score]"));
+  function paintPresets() {
+    var v = els.score.value.trim();
+    presetBtns.forEach(function (b) {
+      var on = b.getAttribute("data-score") === v;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
   fill(els.category, L.CATEGORIES, false);
   els.score.addEventListener("input", function () {
     var v = Number(els.score.value);
     if (els.score.value !== "" && isFinite(v)) els.range.value = Math.max(0, Math.min(720, Math.round(v)));
     paintRange();
+    paintPresets();
     renderNeet(false);
   });
-  els.range.addEventListener("input", function () { els.score.value = els.range.value; paintRange(); renderNeet(false); });
+  els.range.addEventListener("input", function () { els.score.value = els.range.value; paintRange(); paintPresets(); renderNeet(false); });
   var nDebounce;
   els.query.addEventListener("input", function () { clearTimeout(nDebounce); nDebounce = setTimeout(function () { renderNeet(false); }, 120); });
   [els.category, els.quota, els.showBelow].forEach(function (n) { n.addEventListener("change", function () { renderNeet(true); }); });
   els.form.addEventListener("submit", function (e) { e.preventDefault(); renderNeet(true); });
 
+  presetBtns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var v = b.getAttribute("data-score");
+      els.score.value = v;
+      els.range.value = v;
+      paintRange();
+      paintPresets();
+      renderNeet(true);
+    });
+  });
+
   /* ---------- tiles + links (careers / higher) ---------- */
   function fillTiles(container, items) {
     container.textContent = "";
     (items || []).forEach(function (c) {
-      var t = el("article", "tile " + c.c);
-      t.appendChild(icon("big", "i-" + c.i));
-      t.appendChild(icon("menu", "i-lines"));
-      t.appendChild(el("h3", null, c.t));
-      t.appendChild(el("p", null, c.d));
+      var t = el("article", "tile glass-track " + c.c);
+      var iconBox = el("div", "tile-icon");
+      iconBox.appendChild(icon("tile-svg", "i-" + c.i));
+      t.appendChild(iconBox);
+      var copy = el("div", "tile-copy");
+      copy.appendChild(el("h3", null, c.t));
+      copy.appendChild(el("p", null, c.d));
+      t.appendChild(copy);
       container.appendChild(t);
     });
     container.scrollLeft = 0;
@@ -494,16 +610,20 @@ window.MEDEDFILL_JOBS = {
       if (q && (p.n + " " + p.d).toLowerCase().indexOf(q) < 0) return;
       if (!/^https:\/\//.test(p.u)) return;
       var li = el("li");
-      var a = el("a", "link");
+      var a = el("a", "link glass-track");
       a.href = p.u; a.target = "_blank"; a.rel = "noopener noreferrer";
       var main = el("div", "main");
       main.appendChild(el("h3", null, p.n));
       main.appendChild(el("p", null, p.d));
       var tags = el("div", "tags");
       tags.appendChild(el("span", "tag", all ? "All courses" : p.tags.map(function (t) { return COURSE[t].label; }).join(" · ")));
+      var host = hostOf(p.u);
+      if (host) tags.appendChild(el("span", "domain", host));
       main.appendChild(tags);
       a.appendChild(main);
-      a.appendChild(icon("go", "i-chev"));
+      var goWrap = el("span", "go-wrap");
+      goWrap.appendChild(icon("go", "i-chev"));
+      a.appendChild(goWrap);
       li.appendChild(a);
       list.appendChild(li);
       n++;
@@ -528,7 +648,7 @@ window.MEDEDFILL_JOBS = {
     var box = $("stats");
     box.textContent = "";
     COURSES.forEach(function (k) {
-      var d = el("div", "stat");
+      var d = el("div", "stat glass-track");
       d.style.setProperty("--cc", COURSE[k].color);
       d.appendChild(el("b", null, String(colleges.filter(function (c) { return c.course === k; }).length)));
       d.appendChild(el("span", null, COURSE[k].label + " colleges"));
@@ -536,7 +656,7 @@ window.MEDEDFILL_JOBS = {
     });
   }
 
-  /* ---------- tabs ---------- */
+  /* ---------- tabs & floating Liquid Glass lens ---------- */
   var nav = $("nav"), ind = nav.querySelector(".ind");
   var navBtns = Array.prototype.slice.call(nav.querySelectorAll("button"));
   var panels = {};
@@ -547,9 +667,8 @@ window.MEDEDFILL_JOBS = {
   function placeInd() {
     var sel = nav.querySelector('[aria-selected="true"]');
     if (!sel) return;
-    var w = 56;
-    ind.style.width = w + "px";
-    ind.style.left = (sel.offsetLeft + (sel.offsetWidth - w) / 2) + "px";
+    ind.style.width = sel.offsetWidth + "px";
+    ind.style.left = sel.offsetLeft + "px";
   }
   var TITLES = {
     colleges: "MedEdfill | Gujarat NEET College Guide: MBBS, BDS, BAMS & BHMS",
@@ -606,7 +725,7 @@ window.MEDEDFILL_JOBS = {
   function route() {
     var h = location.hash.replace("#", "");
     if (TABS.indexOf(h) >= 0 || !h) return setTab(h, true);
-    var target = $(h);   // in-page anchor such as #city-browse
+    var target = $(h);
     if (target) {
       var owner = target.closest(".panel");
       if (owner) setTab(owner.id.replace("tab-", ""), true);
@@ -615,7 +734,6 @@ window.MEDEDFILL_JOBS = {
   }
   window.addEventListener("hashchange", route);
 
-  // "Show in directory" buttons in the crawlable city list
   Array.prototype.forEach.call(document.querySelectorAll("[data-city]"), function (b) {
     b.addEventListener("click", function () {
       var city = b.getAttribute("data-city");
@@ -629,19 +747,19 @@ window.MEDEDFILL_JOBS = {
     });
   });
 
-  // share
   var shareBtn = $("share-btn"), shareMsg = $("share-msg");
-  shareBtn.addEventListener("click", function () {
-    var url = location.origin + location.pathname;
-    var data = { title: "MedEdfill", text: "Gujarat NEET college guide: MBBS, BDS, BAMS and BHMS cut-offs and careers.", url: url };
-    function copied() { shareMsg.textContent = "Link copied."; }
-    function manual() { shareMsg.textContent = "Copy this link: " + url; }
-    if (navigator.share) navigator.share(data).catch(function () {});
-    else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(copied, manual);
-    else manual();
-  });
+  if (shareBtn && shareMsg) {
+    shareBtn.addEventListener("click", function () {
+      var url = location.origin + location.pathname;
+      var data = { title: "MedEdfill", text: "Gujarat NEET college guide: MBBS, BDS, BAMS and BHMS cut-offs and careers.", url: url };
+      function copied() { shareMsg.textContent = "Link copied."; }
+      function manual() { shareMsg.textContent = "Copy this link: " + url; }
+      if (navigator.share) navigator.share(data).catch(function () {});
+      else if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(copied, manual);
+      else manual();
+    });
+  }
 
-  // course chips shared by NEET, Careers and Higher
   sharedChips.forEach(function (c) {
     buildChips(c, false, function (v) {
       state.course = v;
@@ -652,10 +770,9 @@ window.MEDEDFILL_JOBS = {
     });
   });
 
-  /* ---------- count-up in header ---------- */
   function countUp(node, to) {
     if (reduce) { node.textContent = String(to); return; }
-    var t0 = performance.now(), dur = 1000;
+    var t0 = performance.now(), dur = 900;
     (function step(t) {
       var p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
       node.textContent = String(Math.round(to * e));
