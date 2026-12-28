@@ -1,0 +1,127 @@
+
+/* =====================================================================
+   Liquid Glass v2 — deeper refraction, specular rims, colour under glass
+   ===================================================================== */
+:root{
+  --bg:#050a16;
+  --bg-deep:#02040b;
+  --glass-bg: linear-gradient(155deg, rgba(255,255,255,.15) 0%, rgba(255,255,255,.055) 46%, rgba(255,255,255,.09) 100%);
+  --glass-stroke: rgba(255,255,255,.17);
+  --glass-blur: blur(32px) saturate(200%) brightness(1.06);
+  --glass-blur-sm: blur(20px) saturate(180%);
+  --glass-rim:
+    inset 0 1px 0 0 rgba(255,255,255,.45),
+    inset 0 -1px 0 0 rgba(255,255,255,.10),
+    inset 1px 0 0 0 rgba(255,255,255,.16),
+    inset -1px 0 0 0 rgba(255,255,255,.07);
+  --glass-shadow:
+    0 30px 64px -26px rgba(0,0,0,.86),
+    0 10px 28px -14px rgba(0,0,0,.62),
+    0 0 0 1px rgba(255,255,255,.02);
+}
+
+/* a colour field for the glass to bend — this is what makes it read as glass */
+body{
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(46% 40% at 14% 6%,  rgba(56,189,248,.30), transparent 62%),
+    radial-gradient(40% 36% at 86% 10%, rgba(129,140,248,.26), transparent 64%),
+    radial-gradient(52% 44% at 74% 84%, rgba(45,212,191,.24), transparent 66%),
+    radial-gradient(42% 36% at 20% 90%, rgba(14,165,233,.22), transparent 64%),
+    linear-gradient(180deg, #060c1a 0%, #04070f 55%, #060b16 100%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.ambient .orb{ filter: blur(64px) saturate(160%); opacity:.62; }
+
+/* shared glass surface: tinted, layered, with a specular sweep and a bright rim */
+.card,.ccard,.ncard,.tile,.link,.stat,.cities details,.faqs details,.steps li,
+.toggle,.console,.metric,.meter-card,.share,.filters .field{
+  background-color: rgba(8,15,29,.40);
+  background-image:
+    radial-gradient(150% 90% at 8% -30%, rgba(255,255,255,.22), rgba(255,255,255,0) 58%),
+    radial-gradient(110% 80% at 92% 130%, rgba(94,234,212,.10), rgba(94,234,212,0) 62%),
+    var(--glass-bg);
+  border-color: var(--glass-stroke);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-rim), var(--glass-shadow);
+}
+
+/* brighter refractive edge on the cards */
+.ccard::after,.ncard::after,.tile::after,.link::after,.stat::after,.console::after{
+  background: linear-gradient(150deg,
+    rgba(255,255,255,.55) 0%, rgba(255,255,255,.10) 26%,
+    rgba(255,255,255,0) 50%, rgba(125,211,252,.22) 78%, rgba(45,212,191,.30) 100%);
+  opacity:.85;
+}
+
+/* pointer-tracked caustic, stronger */
+.glass-track::before{
+  background:
+    radial-gradient(320px circle at var(--mx) var(--my), rgba(255,255,255,.22), rgba(125,211,252,.10) 40%, transparent 72%);
+  opacity:.55;
+}
+.glass-track:hover::before{ opacity:1; }
+
+/* lift on hover, press on tap */
+.ccard,.ncard,.tile,.link,.stat{ transition: transform .35s var(--ease-out), box-shadow .35s var(--ease-out); }
+.ccard:hover,.ncard:hover,.link:hover{ transform: translateY(-2px);
+  box-shadow: var(--glass-rim), 0 38px 74px -30px rgba(0,0,0,.9), 0 12px 30px -14px rgba(0,0,0,.65); }
+
+/* header + dock as heavier glass */
+.hdr-in{ background: rgba(8,15,29,.42);
+  background-image: radial-gradient(140% 120% at 6% -40%, rgba(255,255,255,.20), rgba(255,255,255,0) 60%), var(--glass-bg);
+  border-color: rgba(255,255,255,.18);
+  -webkit-backdrop-filter: blur(38px) saturate(210%);
+  backdrop-filter: blur(38px) saturate(210%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.40), 0 24px 50px -26px rgba(0,0,0,.9);
+}
+.nav,.nav-in{ background: rgba(8,15,29,.46);
+  -webkit-backdrop-filter: blur(40px) saturate(210%);
+  backdrop-filter: blur(40px) saturate(210%);
+  border-color: rgba(255,255,255,.18);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.34), 0 22px 46px -22px rgba(0,0,0,.9);
+}
+.nav .tab[aria-selected="true"], .nav [aria-current="page"]{
+  background-image: radial-gradient(120% 140% at 20% -40%, rgba(255,255,255,.26), rgba(255,255,255,0) 62%), var(--glass-bg-strong);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 8px 22px -12px rgba(94,234,212,.55);
+}
+
+/* chips and CTA buttons */
+.chip,.cta{
+  background-image: radial-gradient(130% 120% at 15% -50%, rgba(255,255,255,.24), rgba(255,255,255,0) 60%), var(--glass-bg);
+  border-color: rgba(255,255,255,.16);
+  -webkit-backdrop-filter: var(--glass-blur-sm);
+  backdrop-filter: var(--glass-blur-sm);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.32), 0 10px 24px -14px rgba(0,0,0,.7);
+}
+.cta.primary{
+  background-image: radial-gradient(120% 140% at 12% -60%, rgba(255,255,255,.55), rgba(255,255,255,0) 58%),
+    linear-gradient(135deg, rgba(224,242,254,.96), rgba(103,232,249,.92) 52%, rgba(56,189,248,.94));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.85), 0 18px 40px -18px rgba(56,189,248,.75);
+}
+
+/* numbers stay crisp on glass */
+.ctable b,.cutoff-preview b,.metric b,.summary b,.ncard .yrs b,.qtitle{
+  color:#fff; text-shadow: 0 0 22px rgba(186,230,253,.28);
+  font-variant-numeric: tabular-nums;
+}
+.ctable td small,.note-tiny{ color: rgba(198,214,238,.72); }
+.cname{ color:#f7fbff; }
+
+/* keep blur cheap on phones */
+@media (max-width: 640px){
+  .card,.ccard,.ncard,.tile,.link,.stat,.cities details,.faqs details,.steps li,
+  .toggle,.console,.metric,.meter-card,.share,.filters .field{
+    -webkit-backdrop-filter: blur(18px) saturate(175%);
+    backdrop-filter: blur(18px) saturate(175%);
+    background-color: rgba(8,15,29,.52);
+  }
+  .hdr-in,.nav,.nav-in{ -webkit-backdrop-filter: blur(22px) saturate(185%); backdrop-filter: blur(22px) saturate(185%); }
+  body::before{ filter: blur(44px) saturate(130%); }
+}
+@media (prefers-reduced-motion: reduce){
+  .ccard,.ncard,.tile,.link,.stat{ transition:none; }
+}
