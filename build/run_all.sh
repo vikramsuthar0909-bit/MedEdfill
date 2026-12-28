@@ -7,8 +7,9 @@ python3 build_pages.py
 python3 build_index.py
 cat extra.css >> /workspace/site/style.css
 cat glass.css >> /workspace/site/style.css
+cat polish.css >> /workspace/site/style.css
 rm -f /workspace/site/live-index.html
 mkdir -p /workspace/site/build
-cp assemble.py gen_data_js.py build_site.py build_pages.py build_index.py run_all.sh extra.css glass.css data.json README.md /workspace/site/build/
+cp assemble.py gen_data_js.py build_site.py build_pages.py build_index.py run_all.sh extra.css glass.css polish.css data.json README.md /workspace/site/build/
 echo "BUILD OK"
 ls /workspace/site
