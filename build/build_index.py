@@ -107,9 +107,9 @@ open(os.path.join(OUT,'index.html'),'w').write(h)
 print("index.html bytes:",len(h))
 
 # 9. sitemap
-urls=['https://vikramsutar0909-bit.github.io/MedEdfill/']  # placeholder replaced below
-base='https://vikramsutar0909-bit.github.io/MedEdfill/'
-base='https://vikramsutar0909-bit.github.io/MedEdfill/'
+# one canonical origin for the whole site; the sitemap and every absolute URL
+# in the build derive from this, so the host is spelled once
+base='https://vikramsuthar0909-bit.github.io/MedEdfill/'
 lines=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 lines.append('  <url><loc>%s</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>'%base)
 for c in sorted(cols,key=lambda x:x['slug']):
