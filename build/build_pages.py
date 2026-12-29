@@ -187,14 +187,24 @@ def page(c):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="article">
-<meta name="theme-color" content="#040812">
+<meta name="theme-color" content="#170d38">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230ea5e9'/%3E%3Cpath d='M16 7v18M7 16h18' stroke='white' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <script type="application/ld+json">{jsonld}</script>
 <link rel="stylesheet" href="../college.css">
+<link rel="stylesheet" href="../liquid.css">
+<script src="../motion.js" defer></script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<filter id="lg-refract" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.008 0.014" numOctaves="2" seed="11" result="lgNoise"/>
+<feGaussianBlur in="lgNoise" stdDeviation="4.5" result="lgSoft"/>
+<feDisplacementMap in="SourceGraphic" in2="lgSoft" scale="24" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+</defs></svg>
 <div class="pg-wrap">
   <div class="pg-top">
+    <span class="lg-refract" aria-hidden="true"></span>
     <a class="pg-brand" href="../"><span class="pg-logo">+</span><span><b>MedEdfill</b><span>Gujarat NEET Guide</span></span></a>
     <nav class="pg-nav"><a href="../#colleges">All 148 colleges</a> &nbsp;·&nbsp; <a href="../#neet">NEET score matcher</a></nav>
   </div>
@@ -218,6 +228,21 @@ def page(c):
   </div>
   <div class="pg-foot">
     <p>Source: Gujarat Admission Committee for Professional Undergraduate Medical Educational Courses (ACPUGMEC), <a href="https://medadmgujarat.org" target="_blank" rel="noopener noreferrer">medadmgujarat.org</a>. MedEdfill is an independent guide and is not affiliated with NTA, MCC, AACCC or any government counselling authority. Cut-offs change every year; a past closing score does not guarantee admission.</p>
+  </div>
+</div>
+<div class="capsule" id="lg-capsule" data-open="false">
+  <button class="capsule-btn" type="button" aria-expanded="false" aria-controls="lg-capsule-card">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/></svg>
+    <span class="capsule-lab">Quick jump</span>
+    <svg class="capsule-chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <div class="capsule-card" id="lg-capsule-card" role="region" aria-label="Quick jump">
+    <div class="capsule-in">
+      <p class="capsule-title">Jump straight to</p>
+      <a class="capsule-row" href="../#neet">Check my NEET score<span>Match it against last year's closing scores</span></a>
+      <a class="capsule-row" href="../#colleges">All 148 colleges<span>Gujarat MBBS, BDS, BAMS and BHMS</span></a>
+      <a class="capsule-row" href="../#about">How cut-offs work<span>Quotas, categories and caveats</span></a>
+    </div>
   </div>
 </div>
 </body>
