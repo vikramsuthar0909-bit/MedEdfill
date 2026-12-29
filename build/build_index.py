@@ -31,6 +31,11 @@ def feeline(course,typ,which='gq'):
 # 1. data.js before script.js
 h=h.replace('<script src="script.js" defer></script>','<script src="data.js" defer></script>\n  <script src="script.js" defer></script>',1)
 
+# 1b. wrap hero + metrics into one band so they can sit side by side on desktop
+_i=h.find('<div class="hero">'); _j=h.find('<div class="chips"')
+if _i!=-1 and _j!=-1 and _i<_j and 'hero-band' not in h:
+    h = h[:_i] + '<div class="hero-band">\n' + h[_i:_j] + '</div>\n      ' + h[_j:]
+
 # 2. hero sub
 h=re.sub(r'<p class="sub">Explore 40 MBBS.*?</p>',
  '<p class="sub">Explore 42 MBBS, 13 dental, 45 BAMS and 48 BHMS colleges with the latest closing NEET scores, sanctioned seats, government and management-quota fees, and city-wise cut-offs.</p>',h,count=1,flags=re.S)

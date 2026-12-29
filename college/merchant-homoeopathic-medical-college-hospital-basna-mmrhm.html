@@ -13,68 +13,75 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230ea5e9'/%3E%3Cpath d='M16 7v18M7 16h18' stroke='white' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollegeOrUniversity", "name": "Merchant Homoeopathic Medical College & Hospital Basna", "url": "https://vikramsuthar0909-bit.github.io/MedEdfill/college/merchant-homoeopathic-medical-college-hospital-basna-mmrhm.html", "address": {"@type": "PostalAddress", "addressLocality": "Visnagar", "addressRegion": "Gujarat", "addressCountry": "IN", "streetAddress": "Merchant Homoeopathic Medical College & Hospital, Basna, Dist: Mehsana"}}</script>
 <style>
-  body{background:#040812;color:#e6edf7;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;margin:0;line-height:1.6}
-  a{color:#5eead4}
-  .pg-wrap{max-width:900px;margin:0 auto;padding:0 20px 64px}
-  .pg-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:28px;flex-wrap:wrap}
-  .pg-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#e6edf7}
+  :root{
+    --font-sans:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --ink-1:rgba(255,255,255,.95); --ink-2:rgba(255,255,255,.68); --ink-3:rgba(255,255,255,.46);
+    --hair:rgba(255,255,255,.10); --accent:#67e2f5;
+    --s2:8px; --s3:12px; --s4:16px; --s5:20px; --s6:24px; --s8:32px; --s10:40px; --s12:48px;
+    --r-sm:12px; --r-md:16px; --r-lg:22px; --r-pill:999px;
+    --gutter:clamp(16px,3.2vw,28px);
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box}
+  body{background:radial-gradient(120% 80% at 50% -10%,#0a1730 0%,#050a16 45%,#040812 100%);color:var(--ink-1);font-family:var(--font-sans);font-size:.9375rem;line-height:1.62;letter-spacing:-.006em;margin:0;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  :where(a,button,summary):focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+  .pg-wrap{max-width:1200px;margin:0 auto;padding:0 var(--gutter) 80px}
+  .pg-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);padding:18px 0;border-bottom:1px solid var(--hair);margin-bottom:var(--s6);flex-wrap:wrap}
+  .pg-brand{display:flex;align-items:center;gap:10px;color:var(--ink-1)}
   .pg-logo{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,#0ea5e9,#0d9488);display:grid;place-items:center;font-size:22px;font-weight:700;color:#fff}
-  .pg-brand b{font-family:Outfit,system-ui,sans-serif;font-size:17px;display:block;line-height:1.1}
-  .pg-brand span{font-size:12px;color:#93a4bd}
-  .pg-nav a{font-size:14px;text-decoration:none;color:#93a4bd}
-  .pg-nav a:hover{color:#5eead4}
-  h1{font-family:Outfit,system-ui,sans-serif;font-size:clamp(26px,4vw,40px);line-height:1.15;margin:.2em 0 .35em}
-  .pg-badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-  .pg-b{font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.14);color:#cbd5e1;background:rgba(255,255,255,.04)}
-  .pg-b.g{color:#5eead4;border-color:rgba(94,234,212,.35)}
+  .pg-brand b{font-size:.9375rem;font-weight:650;display:block;line-height:1.15;letter-spacing:-.012em}
+  .pg-brand span span,.pg-brand span{font-size:.6875rem;color:var(--ink-3)}
+  .pg-nav{display:flex;gap:var(--s4);font-size:.8125rem}
+  .pg-nav a{color:var(--ink-3)}
+  .pg-nav a:hover{color:var(--accent)}
+  .pg-grid{display:grid;gap:var(--s8)}
+  @media (min-width:1024px){
+    .pg-grid{grid-template-columns:minmax(0,1fr) 316px;align-items:start;column-gap:var(--s12)}
+    .pg-side{position:sticky;top:24px}
+  }
+  h1{font-size:clamp(1.75rem,1.2rem+2.1vw,2.65rem);line-height:1.08;letter-spacing:-.03em;font-weight:680;margin:.35em 0 .4em;text-wrap:balance}
+  h2{font-size:1.25rem;line-height:1.3;letter-spacing:-.018em;font-weight:640;margin:var(--s10) 0 var(--s3)}
+  h2:first-of-type{margin-top:var(--s8)}
+  h3{font-size:.6875rem;letter-spacing:.085em;text-transform:uppercase;color:var(--ink-3);margin:var(--s5) 0 var(--s2);font-weight:600}
+  .pg-fine{font-size:.8125rem;line-height:1.55;color:var(--ink-3);margin:var(--s2) 0 0}
+  .pg-badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:var(--s4)}
+  .pg-b{font-size:.6875rem;letter-spacing:.02em;height:22px;display:inline-flex;align-items:center;padding:0 9px;border-radius:var(--r-pill);border:1px solid var(--hair);color:var(--ink-2);background:rgba(255,255,255,.04)}
+  .pg-b.g{color:var(--accent);border-color:rgba(103,226,245,.35);background:rgba(103,226,245,.08)}
   .pg-b.r{color:#fca5a5;border-color:rgba(252,165,165,.4);background:rgba(252,165,165,.08)}
   .pg-b.y{color:#fcd34d;border-color:rgba(252,211,77,.4);background:rgba(252,211,77,.08)}
-  .pg-lead{font-size:17px;color:#c7d2e3;margin:0 0 22px}
-  .pg-callout{border:1px solid rgba(252,165,165,.35);background:rgba(252,165,165,.07);border-radius:14px;padding:14px 16px;margin:0 0 22px;font-size:15px}
-  .pg-callout.y{border-color:rgba(252,211,77,.35);background:rgba(252,211,77,.07)}
-  h2{font-family:Outfit,system-ui,sans-serif;font-size:20px;margin:34px 0 12px}
-  h3{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#93a4bd;margin:18px 0 8px}
-  .pg-t{width:100%;border-collapse:collapse;font-size:14px}
-  .pg-t th,.pg-t td{text-align:left;padding:9px 10px;border-bottom:1px solid rgba(255,255,255,.07);vertical-align:top}
-  .pg-t th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#93a4bd;font-weight:600}
-  .pg-t td b{font-size:15px}
-  .pg-t td small{display:block;color:#8fa0b8;font-size:11.5px}
-  .pg-tw{overflow-x:auto;border:1px solid rgba(255,255,255,.08);border-radius:12px}
-  .pg-kv{width:100%;border-collapse:collapse;font-size:15px}
-  .pg-kv th{width:44%;text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.07);color:#93a4bd;font-weight:500}
-  .pg-kv td{padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.07)}
-  .pg-fine{font-size:12.5px;color:#8fa0b8;margin:10px 0 0}
-  .pg-cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:8px}
-  .pg-card{display:block;padding:12px 14px;border:1px solid rgba(255,255,255,.09);border-radius:12px;text-decoration:none;color:#e6edf7;background:rgba(255,255,255,.02)}
-  .pg-card span{display:block;font-size:12px;color:#93a4bd;margin-top:3px}
-  .pg-card:hover{border-color:rgba(94,234,212,.4)}
-  .pg-foot{border-top:1px solid rgba(255,255,255,.08);margin-top:40px;padding-top:18px;font-size:13px;color:#8fa0b8}
-  /* liquid glass layer */
-  body::before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;
-    background:radial-gradient(46% 40% at 14% 8%,rgba(56,189,248,.30),transparent 62%),
-      radial-gradient(40% 36% at 86% 12%,rgba(129,140,248,.26),transparent 64%),
-      radial-gradient(52% 44% at 72% 82%,rgba(45,212,191,.24),transparent 66%),
-      radial-gradient(60% 50% at 50% 45%,rgba(30,58,138,.20),transparent 70%);
-    filter:blur(58px) saturate(135%)}
-  .pg-top{background:rgba(8,15,29,.42);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:12px 16px;margin:16px 0 26px;
-    -webkit-backdrop-filter:blur(34px) saturate(200%);backdrop-filter:blur(34px) saturate(200%);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 24px 50px -26px rgba(0,0,0,.85)}
-  .pg-kv,.pg-tw,.pg-callout,.pg-card{background-color:rgba(8,15,29,.42);
-    background-image:radial-gradient(150% 90% at 8% -30%,rgba(255,255,255,.18),rgba(255,255,255,0) 58%),linear-gradient(155deg,rgba(255,255,255,.10),rgba(255,255,255,.04))}
-  .pg-kv,.pg-tw{border:1px solid rgba(255,255,255,.15);border-radius:16px;overflow:hidden;
-    -webkit-backdrop-filter:blur(26px) saturate(185%);backdrop-filter:blur(26px) saturate(185%);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.34),0 22px 46px -26px rgba(0,0,0,.85)}
-  .pg-tw{border-radius:16px}
-  .pg-card{-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
-    border:1px solid rgba(255,255,255,.15);box-shadow:inset 0 1px 0 rgba(255,255,255,.30),0 18px 40px -24px rgba(0,0,0,.8);
-    transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s cubic-bezier(.16,1,.3,1)}
-  .pg-card:hover{transform:translateY(-2px);border-color:rgba(94,234,212,.45);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 26px 52px -26px rgba(0,0,0,.9)}
-  .pg-t td b{color:#fff;font-variant-numeric:tabular-nums;text-shadow:0 0 20px rgba(186,230,253,.25)}
-  .pg-b{background:rgba(8,15,29,.45);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
-  @media (max-width:640px){
-    .pg-kv,.pg-tw,.pg-card,.pg-top{-webkit-backdrop-filter:blur(18px) saturate(175%);backdrop-filter:blur(18px) saturate(175%)}
-    body::before{filter:blur(42px) saturate(130%)}
+  .pg-lead{font-size:1.0625rem;line-height:1.55;color:var(--ink-2);margin:0 0 var(--s5);max-width:62ch}
+  .pg-callout{border:1px solid rgba(252,165,165,.32);background:rgba(252,165,165,.06);border-radius:var(--r-md);padding:var(--s4);margin:0 0 var(--s5);font-size:.9375rem;color:var(--ink-1)}
+  .pg-callout.y{border-color:rgba(252,211,77,.32);background:rgba(252,211,77,.06)}
+  .pg-t{width:100%;border-collapse:collapse;font-size:.875rem;font-variant-numeric:tabular-nums}
+  .pg-t th,.pg-t td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--hair);vertical-align:top}
+  .pg-t th{font-size:.6875rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+  .pg-t td b{font-size:.9375rem;font-weight:660;letter-spacing:-.01em}
+  .pg-t td small{display:block;color:var(--ink-3);font-size:.6875rem;margin-top:2px}
+  .pg-tw{overflow-x:auto;border:1px solid var(--hair);border-radius:var(--r-md);background:rgba(255,255,255,.025)}
+  .pg-kv{width:100%;border-collapse:collapse;font-size:.9375rem;border:1px solid var(--hair);border-radius:var(--r-md);overflow:hidden;background:rgba(255,255,255,.025)}
+  .pg-kv th{width:42%;text-align:left;padding:12px 14px;border-bottom:1px solid var(--hair);color:var(--ink-3);font-weight:500;font-size:.8125rem}
+  .pg-kv td{padding:12px 14px;border-bottom:1px solid var(--hair);font-variant-numeric:tabular-nums}
+  .pg-kv tr:last-child th,.pg-kv tr:last-child td{border-bottom:0}
+  .pg-side-card{border:1px solid var(--hair);border-radius:var(--r-lg);padding:var(--s5);background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.028));box-shadow:0 18px 44px -24px rgba(0,0,0,.6)}
+  .pg-side-card h3{margin-top:0}
+  .pg-side-row{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s3);padding:9px 0;border-bottom:1px solid var(--hair);font-size:.8125rem}
+  .pg-side-row:last-of-type{border-bottom:0}
+  .pg-side-row span{color:var(--ink-3)}
+  .pg-side-row b{font-weight:640;font-variant-numeric:tabular-nums;text-align:right}
+  .pg-side-big{font-size:1.5rem;font-weight:680;letter-spacing:-.02em;line-height:1.1}
+  .pg-side-cta{display:flex;align-items:center;justify-content:center;height:40px;margin-top:var(--s4);border-radius:var(--r-pill);background:var(--accent);color:#04222b;font-weight:650;font-size:.8125rem}
+  .pg-side-cta:hover{text-decoration:none;filter:brightness(1.05)}
+  .pg-cards{display:grid;gap:var(--s2);grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+  .pg-card{display:block;padding:var(--s3) var(--s4);border:1px solid var(--hair);border-radius:var(--r-sm);color:var(--ink-1);font-size:.875rem;font-weight:560;background:rgba(255,255,255,.03)}
+  .pg-card span{display:block;color:var(--ink-3);font-size:.75rem;font-weight:400;margin-top:2px}
+  .pg-card:hover{border-color:rgba(103,226,245,.35);text-decoration:none}
+  .pg-foot{margin-top:var(--s12);padding-top:var(--s5);border-top:1px solid var(--hair);font-size:.8125rem;line-height:1.6;color:var(--ink-3)}
+  .pg-foot a{color:var(--ink-2)}
+  @media (max-width:560px){
+    .pg-kv th{width:46%}
+    h2{margin-top:var(--s8)}
   }
 </style>
 </head>
@@ -85,6 +92,8 @@
     <nav class="pg-nav"><a href="../#colleges">All 148 colleges</a> &nbsp;·&nbsp; <a href="../#neet">NEET score matcher</a></nav>
   </div>
   <p class="pg-fine"><a href="../#colleges">← Back to the Gujarat college directory</a></p>
+  <div class="pg-grid">
+  <main class="pg-main">
   <h1>Merchant Homoeopathic Medical College &amp; Hospital Basna</h1>
   <div class="pg-badges"><span class="pg-b">Private / Trust</span><span class="pg-b">Visnagar</span><span class="pg-b g">BHMS</span><span class="pg-b">MMRHM</span></div>
   <p class="pg-lead">BHMS college in Visnagar, Gujarat. 100 sanctioned seats. In the 2025 Gujarat counselling round it closed at 170 for OPEN candidates in the government quota.</p>
@@ -97,6 +106,9 @@
   <p class="pg-fine">Closing score and all-India rank of the last admitted candidate, from the ACPUGMEC institute-wise last-rank tables. A dash means that category was not published for that year.</p>
   <h2>Other colleges in Visnagar</h2>
   <div class="pg-cards"><a class="pg-card" href="merchant-ayurved-college-at-post-basna-ta-visnagar-mray.html">Merchant Ayurved College At &amp; post Basna Ta- Visnagar<span>BAMS · Visnagar</span></a><a class="pg-card" href="narsinhbhai-patel-dental-college-hospital-visnagar-vd.html">Narsinhbhai Patel Dental College &amp; Hospital Visnagar<span>Dental (BDS) · Visnagar</span></a><a class="pg-card" href="nootan-homeopathic-medical-college-hospital-visnagar-vnhm.html">Nootan Homeopathic Medical College &amp; Hospital Visnagar<span>BHMS · Visnagar</span></a><a class="pg-card" href="nootan-medical-college-research-centre-visnagar-vismed.html">Nootan Medical College &amp; Research Centre Visnagar<span>MBBS · Visnagar</span></a></div>
+  </main>
+  <aside class="pg-side"><div class="pg-side-card"><h3>At a glance</h3><div class="pg-side-row"><span>Course</span><b>BHMS</b></div><div class="pg-side-row"><span>City</span><b>Visnagar</b></div><div class="pg-side-row"><span>Sanctioned seats</span><b>100</b></div><div class="pg-side-row"><span>Government-quota fee</span><b>₹1.16 lakh</b></div><div class="pg-side-row"><span>2025 GQ OPEN closing</span><b class="pg-side-big">170</b></div><div class="pg-side-row"><span>All-India rank</span><b>945,465</b></div><a class="pg-side-cta" href="../#neet">Check my NEET score</a></div></aside>
+  </div>
   <div class="pg-foot">
     <p>Source: Gujarat Admission Committee for Professional Undergraduate Medical Educational Courses (ACPUGMEC), <a href="https://medadmgujarat.org" target="_blank" rel="noopener noreferrer">medadmgujarat.org</a>. MedEdfill is an independent guide and is not affiliated with NTA, MCC, AACCC or any government counselling authority. Cut-offs change every year; a past closing score does not guarantee admission.</p>
   </div>

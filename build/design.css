@@ -1,0 +1,361 @@
+/* =========================================================================
+   MedEdfill design system  (v1)
+   One type scale, one spacing rhythm, one grid, one colour ramp.
+   Appended last so it settles every earlier layer.
+   ========================================================================= */
+
+:root{
+  /* ---- type ---------------------------------------------------------- */
+  --font-sans: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI",
+               Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-num: ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --fs-display: clamp(2.35rem, 1.45rem + 3.1vw, 3.9rem);
+  --fs-h2:      clamp(1.3rem, 1.12rem + .62vw, 1.6rem);
+  --fs-h3:      1.0625rem;   /* 17 */
+  --fs-lead:    clamp(.975rem, .94rem + .2vw, 1.0625rem);
+  --fs-body:    .9375rem;    /* 15 */
+  --fs-sm:      .8125rem;    /* 13 */
+  --fs-xs:      .6875rem;    /* 11 */
+
+  --lh-display: 1.04;
+  --lh-h2: 1.22;
+  --lh-h3: 1.35;
+  --lh-body: 1.62;
+
+  --tr-display: -.032em;
+  --tr-h2: -.018em;
+  --tr-h3: -.011em;
+  --tr-label: .085em;
+
+  /* ---- space (4px base) ---------------------------------------------- */
+  --s1: 4px;  --s2: 8px;  --s3: 12px; --s4: 16px;
+  --s5: 20px; --s6: 24px; --s8: 32px; --s10: 40px;
+  --s12: 48px; --s16: 64px; --s20: 80px;
+
+  /* ---- radius / elevation -------------------------------------------- */
+  --r-xs: 8px; --r-sm: 12px; --r-md: 16px; --r-lg: 22px; --r-xl: 28px;
+  --r-pill: 999px;
+  --el-1: 0 1px 2px rgba(0,0,0,.28), 0 4px 12px -6px rgba(0,0,0,.35);
+  --el-2: 0 2px 4px rgba(0,0,0,.30), 0 14px 32px -16px rgba(0,0,0,.55);
+  --el-3: 0 4px 8px rgba(0,0,0,.30), 0 26px 56px -24px rgba(0,0,0,.62);
+
+  /* ---- ink ramp ------------------------------------------------------- */
+  --ink-1: rgba(255,255,255,.95);
+  --ink-2: rgba(255,255,255,.68);
+  --ink-3: rgba(255,255,255,.46);
+  --hair:  rgba(255,255,255,.10);
+  --hair-2:rgba(255,255,255,.16);
+
+  /* ---- accent --------------------------------------------------------- */
+  --accent: #67e2f5;
+  --accent-ink: #04222b;
+  --accent-soft: rgba(103,226,245,.14);
+
+  /* ---- layout --------------------------------------------------------- */
+  --wrap: 1200px;
+  --gutter: clamp(16px, 3.2vw, 28px);
+  --card-min: 348px;
+}
+
+/* ---- base ------------------------------------------------------------- */
+html{ -webkit-text-size-adjust:100%; }
+body{
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  letter-spacing: -.006em;
+  color: var(--ink-1);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.wrap{ width:100%; max-width:var(--wrap); margin-inline:auto; padding-inline:var(--gutter); }
+
+::selection{ background: rgba(103,226,245,.28); color:#fff; }
+
+/* one focus treatment everywhere */
+:where(a,button,select,input,summary,[tabindex]):focus-visible{
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: var(--r-xs);
+}
+
+/* ---- type roles ------------------------------------------------------- */
+.eyebrow{
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: var(--tr-label);
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin: 0 0 var(--s3);
+}
+.title{
+  font-size: var(--fs-display);
+  line-height: var(--lh-display);
+  letter-spacing: var(--tr-display);
+  font-weight: 680;
+  margin: 0 0 var(--s4);
+  text-wrap: balance;
+}
+.sub{
+  font-size: var(--fs-lead);
+  line-height: 1.55;
+  color: var(--ink-2);
+  max-width: 58ch;
+  margin: 0;
+  text-wrap: pretty;
+}
+.section > h2, .section > h2, h2.sec-h{
+  font-size: var(--fs-h2);
+  line-height: var(--lh-h2);
+  letter-spacing: var(--tr-h2);
+  font-weight: 640;
+  margin: 0 0 var(--s4);
+}
+.hint, .fine{
+  font-size: var(--fs-sm);
+  line-height: 1.55;
+  color: var(--ink-3);
+}
+.num, .cutoff-preview b, .cstat b{ font-variant-numeric: tabular-nums; }
+
+/* ---- page rhythm ------------------------------------------------------ */
+.hero{
+  padding-block: var(--s12) var(--s8);
+  display: grid;
+  gap: var(--s6);
+}
+.hero .cta-row{ margin-top: var(--s2); }
+.section{ margin-top: var(--s12); }
+.section:first-of-type{ margin-top: var(--s8); }
+
+/* hero band: text and figures share one row on desktop ------------------ */
+.hero-band{ display:grid; gap: var(--s6); }
+/* header ---------------------------------------------------------------- */
+.hdr-in{ gap: var(--s4); }
+.brand-name{ font-size: .9375rem; font-weight: 650; letter-spacing: -.012em; }
+.brand-sub{ font-size: var(--fs-xs); color: var(--ink-3); letter-spacing: .02em; }
+.count-pill{ font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+
+/* ---- hero metrics: one row, shared baseline, no ragged heights -------- */
+.metrics{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: var(--s3);
+  margin-top: var(--s5);
+}
+@media (min-width: 720px){
+  .metrics{ grid-template-columns: repeat(4, minmax(0,1fr)); gap: var(--s4); }
+}
+.metric{
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: var(--s3);
+  padding: var(--s4);
+  border-radius: var(--r-md);
+  min-height: 76px;
+}
+.metric b{
+  display: block;
+  font-size: 1.25rem;
+  line-height: 1.15;
+  font-weight: 660;
+  letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums;
+}
+.metric span{
+  display: block;
+  font-size: var(--fs-sm);
+  line-height: 1.3;
+  color: var(--ink-3);
+  margin-top: 2px;
+}
+
+/* ---- filter cluster: one control height, one gap ---------------------- */
+.dir-filters{ display:flex; flex-wrap:wrap; gap: var(--s2); }
+.chips{ display:flex; flex-wrap:wrap; gap: var(--s2); }
+.chip, .preset{ font-size: var(--fs-sm); }
+
+.filters{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--s2);
+  margin-top: var(--s4);
+}
+@media (min-width: 720px){
+  .filters{ grid-template-columns: minmax(0,1.6fr) repeat(3, minmax(0,1fr)); gap: var(--s3); }
+}
+.filters > *{ min-height: 44px; height: 44px; }
+.field, .filters select, .filters input{
+  font-size: var(--fs-sm);
+  height: 44px;
+}
+.showing-bar{ margin-top: var(--s4); }
+.showing{ font-size: var(--fs-sm); color: var(--ink-3); }
+
+/* ---- card grid: real columns, capped card width ----------------------- */
+.clist{
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-min)), 1fr));
+  gap: var(--s3);
+  margin-top: var(--s4);
+}
+@media (min-width: 1180px){
+  .clist{ grid-template-columns: repeat(3, minmax(0,1fr)); gap: var(--s4); }
+}
+
+/* ---- card: three tiers, fixed rhythm --------------------------------- */
+.ccard{
+  border-radius: var(--r-lg);
+  box-shadow: var(--el-2);
+}
+.ccard .chead{
+  display: grid;
+  gap: var(--s2);
+  padding: var(--s4) var(--s4) var(--s3);
+}
+.ccard .r1{
+  display:flex; align-items:center; gap: var(--s2);
+  min-height: 22px;
+}
+.ccard .cname{
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+  font-weight: 620;
+  letter-spacing: var(--tr-h3);
+  color: var(--ink-1);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: calc(var(--lh-h3) * 2em);
+}
+.ccard .meta-row{
+  display:flex; align-items:center; justify-content:space-between;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  min-height: 26px;
+}
+.ccard .meta-row > .cutoff-preview{ margin-left:auto; }
+.ccard .meta{ display:flex; flex-wrap:wrap; gap: 6px; align-items:center; }
+.ccard .cpill, .ccard .code-chip, .ccard .qchip, .ccard .badge{
+  font-size: var(--fs-xs);
+  letter-spacing: .02em;
+  height: 22px;
+  display:inline-flex; align-items:center;
+  padding-inline: 8px;
+}
+.ccard .cutoff-preview{
+  display:flex; align-items:baseline; gap: 6px;
+  flex: 0 0 auto;
+  padding: 4px 9px;
+  border-radius: var(--r-xs);
+}
+.ccard .cutoff-preview small{ font-size: var(--fs-xs); color: var(--ink-3); letter-spacing:.03em; }
+.ccard .cutoff-preview b{ font-size: 1rem; font-weight: 680; letter-spacing: -.015em; }
+.ccard .seats-line, .ccard .seats{
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+  margin: 0;
+}
+.ccard .cbody{ border-top: 1px solid var(--hair); }
+
+/* status pills read as states, not decoration */
+.ccard .status, .status-pill{ font-size: var(--fs-xs); letter-spacing: .01em; }
+
+/* ---- buttons --------------------------------------------------------- */
+.cta, .btn{
+  min-height: 44px;
+  padding-inline: var(--s5);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: -.005em;
+  border-radius: var(--r-pill);
+}
+.cta.primary{ background: var(--accent); color: var(--accent-ink); box-shadow: var(--el-1); }
+
+/* ---- empty state ----------------------------------------------------- */
+.empty{
+  font-size: var(--fs-body);
+  color: var(--ink-2);
+  padding: var(--s8) var(--s4);
+  text-align: center;
+}
+
+/* ---- desktop: the dock is a phone affordance -------------------------- */
+@media (min-width: 900px){
+  .dock, .nav{ display: none !important; }
+}
+
+/* ---- reduced motion -------------------------------------------------- */
+@media (prefers-reduced-motion: reduce){
+  *{ animation-duration: .001ms !important; animation-iteration-count: 1 !important;
+     transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}
+
+/* ---- desktop hero band (declared last so it settles the metric grid) --- */
+@media (min-width: 1080px){
+  .hero-band{
+    grid-template-columns: minmax(0,1.22fr) minmax(0,.78fr);
+    align-items: end;
+    column-gap: var(--s12);
+  }
+  .hero{ padding-block: var(--s8) var(--s4); }
+  .metrics{
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: var(--s3);
+    margin-top: 0;
+  }
+  .metric{ min-height: 84px; padding: var(--s4) var(--s4); }
+}
+
+/* ---- phones: tighter hero, full-width CTAs, room for the dock -------- */
+@media (max-width: 899px){
+  body{ padding-bottom: 92px; }
+}
+@media (max-width: 719px){
+  .hero{ padding-block: var(--s6) var(--s2); }
+  .hero-band{ gap: var(--s3); }
+  .metrics{ margin-top: 0; }
+  .title{ font-size: clamp(2.1rem, 1.4rem + 3.4vw, 2.9rem); }
+  .sub{ font-size: .9375rem; }
+}
+@media (max-width: 560px){
+  .cta-row{ display:grid; grid-template-columns: 1fr 1fr; gap: var(--s2); }
+  .cta-row .cta{ width:100%; justify-content:center; padding-inline: var(--s3); }
+  .filters{ grid-template-columns: 1fr; }
+  .clist{ gap: var(--s3); }
+  .ccard .chead{ padding: var(--s4) var(--s4) var(--s3); }
+}
+
+/* ---- card top row: chevron is pinned, so the status pill can never
+        push it onto a second line --------------------------------------- */
+.ccard .chead{ position: relative; }
+.ccard .chev-wrap{
+  position: absolute;
+  top: var(--s4);
+  right: var(--s4);
+  margin: 0;
+}
+.ccard .r1{ padding-right: 38px; flex-wrap: nowrap; min-width: 0; }
+.ccard .r1 .city{ overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ---- phones: one scrollable chip row, so the fold stays clean --------- */
+@media (max-width: 719px){
+  .chips, .dir-filters{
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+    margin-inline: calc(var(--gutter) * -1);
+    padding-inline: var(--gutter);
+  }
+  .chips::-webkit-scrollbar, .dir-filters::-webkit-scrollbar{ display: none; }
+  .chip, .preset{ flex: 0 0 auto; }
+  .hero{ padding-block: var(--s5) 0; }
+  .title{ margin-bottom: var(--s3); }
+  .sub{ margin-bottom: 0; }
+  .cta-row{ margin-top: var(--s1); }
+}
+html{ scroll-padding-bottom: 96px; }
