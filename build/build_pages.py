@@ -230,20 +230,6 @@ def page(c):
     <p>Source: Gujarat Admission Committee for Professional Undergraduate Medical Educational Courses (ACPUGMEC), <a href="https://medadmgujarat.org" target="_blank" rel="noopener noreferrer">medadmgujarat.org</a>. MedEdfill is an independent guide and is not affiliated with NTA, MCC, AACCC or any government counselling authority. Cut-offs change every year; a past closing score does not guarantee admission.</p>
   </div>
 </div>
-<div class="capsule" id="lg-capsule" data-open="false">
-  <button class="capsule-btn" type="button" aria-expanded="false" aria-controls="lg-capsule-card">
-    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/></svg>
-    <span class="capsule-lab">Quick jump</span>
-    <svg class="capsule-chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>
-  </button>
-  <div class="capsule-card" id="lg-capsule-card" role="region" aria-label="Quick jump">
-    <div class="capsule-in">
-      <p class="capsule-title">Jump straight to</p>
-      <a class="capsule-row" href="../#neet">Check my NEET score<span>Match it against last year's closing scores</span></a>
-      <a class="capsule-row" href="../#colleges">All 148 colleges<span>Gujarat MBBS, BDS, BAMS and BHMS</span></a>
-      <a class="capsule-row" href="../#about">How cut-offs work<span>Quotas, categories and caveats</span></a>
-    </div>
-  </div>
 </div>
 </body>
 </html>'''.format(title=E(title),desc=E(desc),slug=c['slug'],jsonld=json.dumps(jsonld,ensure_ascii=False),
