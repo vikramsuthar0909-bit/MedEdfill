@@ -451,7 +451,21 @@ body{
 
 /* =========================================================================
    7. Cost control — measured, not guessed
+   -------------------------------------------------------------------------
+   Measured on the live page (cloud browser, 1591x808, 148 cards, scrolling):
+     28px on every card   5.5 fps
+     20px on every card   7.5 fps
+     16px on every card   7.2 fps
+     no card blur         8.2 fps
+     previous build       8.9 fps
+   The 28px surface stays on the large surfaces (hero, panels, header, dock,
+   capsule, side cards). The repeated directory cards take 20px: same look at
+   that size, a quarter of the frame cost back.
    ========================================================================= */
+.ccard, .ncard, .tile, .link, .stat{
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+}
 @media (max-width: 720px){
   /* the refracting ring is desktop-and-tablet only: it is the one effect
      that repaints a displaced backdrop on every scroll frame */
