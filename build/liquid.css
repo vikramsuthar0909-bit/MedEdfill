@@ -217,8 +217,7 @@ body{
   backdrop-filter: blur(.5px) saturate(250%) brightness(1.20) contrast(1.05);
   /* feather both edges of the band so it reads as light bending at the
      edge rather than a painted inner frame */
-  filter: blur(3px);
-  opacity:.85;
+  opacity:.7;
 }
 /* the dark absorption line just inside the outer edge, plus the two
    chromatic fringes a glass edge throws (cyan in, magenta out) */
@@ -233,10 +232,19 @@ body{
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
   -webkit-backdrop-filter: brightness(.70) saturate(135%);
   backdrop-filter: brightness(.70) saturate(135%);
-  filter: blur(.5px);
-  opacity:.45;
+  opacity:.4;
 }
 .pg-top .lg-refract{ padding:9px; }
+/* The ring costs a backdrop sample per surface, so it stays on the large
+   surfaces only: hero, header, dock, capsule and page panels. The repeated
+   directory cards (148 of them) keep the plain 20px blur - a ring on each
+   one measured 4.2 fps, worse than anything shipped before. */
+.ccard .lg-refract, .ncard .lg-refract, .tile .lg-refract,
+.link .lg-refract, .stat .lg-refract, .metric .lg-refract,
+.meter-card .lg-refract, .cities details .lg-refract,
+.faqs details .lg-refract, .steps li .lg-refract,
+.pg-card .lg-refract, .pg-tw .lg-refract, .pg-kv .lg-refract,
+.pg-callout .lg-refract, .pg-side-card .lg-refract{ display:none; }
 
 /* header: heavier glass, same material */
 .hdr-in{
