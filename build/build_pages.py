@@ -196,11 +196,7 @@ def page(c):
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-<filter id="lg-refract" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
-<feTurbulence type="fractalNoise" baseFrequency="0.008 0.014" numOctaves="2" seed="11" result="lgNoise"/>
-<feGaussianBlur in="lgNoise" stdDeviation="4.5" result="lgSoft"/>
-<feDisplacementMap in="SourceGraphic" in2="lgSoft" scale="24" xChannelSelector="R" yChannelSelector="G"/>
-</filter>
+<!-- displacement filter removed: measured to displace nothing in Chromium -->
 </defs></svg>
 <div class="pg-wrap">
   <div class="pg-top">
