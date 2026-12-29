@@ -190,7 +190,7 @@ def page(c):
 <meta name="theme-color" content="#040812">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230ea5e9'/%3E%3Cpath d='M16 7v18M7 16h18' stroke='white' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <script type="application/ld+json">{jsonld}</script>
-<style>{css}</style>
+<link rel="stylesheet" href="../college.css">
 </head>
 <body>
 <div class="pg-wrap">
@@ -222,9 +222,10 @@ def page(c):
 </div>
 </body>
 </html>'''.format(title=E(title),desc=E(desc),slug=c['slug'],jsonld=json.dumps(jsonld,ensure_ascii=False),
-                 css=PAGE_CSS,name=E(name),badges=''.join(badges),lead=E(lead),callout=callout,kv=kvhtml,
+                 name=E(name),badges=''.join(badges),lead=E(lead),callout=callout,kv=kvhtml,
                  cuts=cutoff_tables(c),city=E(city),same=samehtml,side=sidehtml)
 
+open(os.path.join(OUT,'college.css'),'w').write(PAGE_CSS)
 os.makedirs(os.path.join(OUT,'college'),exist_ok=True)
 for c in cols:
     open(os.path.join(OUT,'college',c['slug']+'.html'),'w').write(page(c))
