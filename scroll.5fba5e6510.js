@@ -16,6 +16,20 @@
       requestAnimationFrame(function () { queued = false; apply(); });
     }, { passive: true });
     apply();
+    /* ---------- 7. hero follows the pointer with a soft light ---------- */
+  (function () {
+    var hero = doc.querySelector('.hero');
+    if (!hero || reduce) return;
+    var set = function (e) {
+      var r = hero.getBoundingClientRect();
+      hero.style.setProperty('--gx', (((e.clientX - r.left) / r.width) * 100).toFixed(1) + '%');
+      hero.style.setProperty('--gy', (((e.clientY - r.top) / r.height) * 100).toFixed(1) + '%');
+      hero.classList.add('lit');
+    };
+    hero.addEventListener('pointermove', set, { passive: true });
+    hero.addEventListener('pointerdown', set, { passive: true });
+    hero.addEventListener('pointerleave', function () { hero.classList.remove('lit'); }, { passive: true });
   })();
+})();
 
 ;

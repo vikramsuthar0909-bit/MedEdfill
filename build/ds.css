@@ -23,32 +23,32 @@
    ========================================================================== */
 
 :root {
-  --paper: #faf8f3;
-  --paper-2: #fffdfa;
-  --paper-3: #f2efe7;
-  --sage-50: #eff3ec;
-  --sage-100: #e3eade;
-  --sage-200: #ccd8c9;
-  --sage-300: #adc0ad;
-  --sage-500: #6f8b78;
-  --sage-700: #3f5c49;
-  --ink: #13201a;
-  --ink-2: #33443a;
-  --ink-3: #5b6b61;
-  --ink-4: #7a887f;
-  --accent: #0f6b4a;
-  --accent-hi: #14855c;
+  --paper: #faf7f0;
+  --paper-2: #fffdf8;
+  --paper-3: #f1ece1;
+  --sage-50: #e9efec;
+  --sage-100: #dde6e1;
+  --sage-200: #c6d3cd;
+  --sage-300: #a7b8b2;
+  --sage-500: #5f7a74;
+  --sage-700: #33504b;
+  --ink: #10201f;
+  --ink-2: #2f403f;
+  --ink-3: #586a68;
+  --ink-4: #788684;
+  --accent: #0d3b3b;
+  --accent-hi: #14514f;
   --accent-ink: #ffffff;
-  --accent-soft: rgba(15, 107, 74, .10);
+  --accent-soft: rgba(13, 59, 59, .10);
   --ok: #2f7a4f;
   --ok-soft: rgba(47, 122, 79, .12);
-  --warn: #a9761f;
-  --warn-soft: rgba(169, 118, 31, .14);
+  --warn: #b0752a;
+  --warn-soft: rgba(176, 117, 42, .16);
   --danger: #a6402a;
   --danger-soft: rgba(166, 64, 42, .10);
-  --hair: rgba(19, 32, 26, .10);
-  --hair-2: rgba(19, 32, 26, .16);
-  --hair-3: rgba(19, 32, 26, .06);
+  --hair: rgba(13, 59, 59, .11);
+  --hair-2: rgba(13, 59, 59, .18);
+  --hair-3: rgba(13, 59, 59, .07);
   --font-display: "Outfit","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --font-text: "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --font-num: "Inter",ui-monospace,"SF Mono",Menlo,monospace;
@@ -93,7 +93,7 @@
   --dur-1: 140ms;
   --dur-2: 240ms;
   --dur-3: 420ms;
-  --ring: 0 0 0 3px rgba(15, 107, 74, .22);
+  --ring: 0 0 0 3px rgba(13, 59, 59, .22);
   --wrap-max: 1200px;
   --gutter-x: clamp(16px, 3.2vw, 32px);
   --bg: var(--paper);
@@ -105,7 +105,7 @@
   --sage-deep: var(--accent);
   --sage-ink: #0d5a3f;
   --sage-wash: var(--accent-soft);
-  --sage-wash-hi: rgba(15, 107, 74, .16);
+  --sage-wash-hi: rgba(13, 59, 59, .16);
   --text: var(--ink);
   --text-2: var(--ink-2);
   --ink-1: var(--ink);
@@ -235,7 +235,7 @@ body {
   display: none
 }
 ::selection {
-  background: rgba(15,107,74,.16);
+  background: rgba(13,59,59,.16);
   color: var(--ink)
 }
 a {
@@ -450,7 +450,7 @@ b {
   height: 6px;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 0 3px rgba(15,107,74,.12)
+  box-shadow: 0 0 0 3px rgba(13,59,59,.12)
 }
 .hero.hero-card {
   position: relative;
@@ -516,7 +516,7 @@ b {
   width: 118%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 50%,rgba(15,107,74,.14),rgba(173,192,173,.2) 44%,transparent 68%);
+  background: radial-gradient(circle at 50% 50%,rgba(13,59,59,.14),rgba(173,192,173,.2) 44%,transparent 68%);
   pointer-events: none
 }
 .chart {
@@ -645,7 +645,7 @@ b {
   display: grid;
   place-items: center;
   background: var(--accent-soft)!important;
-  border: 1px solid rgba(15,107,74,.14)!important;
+  border: 1px solid rgba(13,59,59,.14)!important;
   color: var(--accent)!important
 }
 .metric-ico .ico {
@@ -820,7 +820,7 @@ select:focus {
   border-color: var(--hair-2)
 }
 .ccard.open {
-  border-color: rgba(15,107,74,.26);
+  border-color: rgba(13,59,59,.26);
   box-shadow: var(--sh-2)
 }
 .ccard .chead {
@@ -1151,7 +1151,7 @@ select:focus {
   margin: var(--sp-1) var(--sp-3) var(--sp-3);
   padding: 7px 12px;
   border-radius: var(--rad-pill);
-  border: 1px solid rgba(15,107,74,.22);
+  border: 1px solid rgba(13,59,59,.22);
   background: var(--accent-soft);
   color: var(--accent);
   font: 600 12px/1 var(--font-text);
@@ -1304,7 +1304,7 @@ input.bigscore:focus {
 }
 .preset:hover {
   background: var(--sage-50);
-  border-color: rgba(15,107,74,.28);
+  border-color: rgba(13,59,59,.28);
   color: var(--ink)
 }
 .preset:active {
@@ -1936,7 +1936,7 @@ input.bigscore:focus {
   height: 100%;
   border-radius: var(--rad-pill);
   background: var(--sage-50);
-  border: 1px solid rgba(15,107,74,.16);
+  border: 1px solid rgba(13,59,59,.16);
   box-shadow: none;
   transition: left var(--dur-3) var(--ease-out),width var(--dur-3) var(--ease-out);
   pointer-events: none
@@ -2011,7 +2011,7 @@ input.bigscore:focus {
 }
 .cta:hover {
   background: #fff;
-  border-color: rgba(15,107,74,.32);
+  border-color: rgba(13,59,59,.32);
   color: var(--accent);
   transform: translateY(-1px);
   box-shadow: var(--sh-1);
@@ -2026,13 +2026,13 @@ input.bigscore:focus {
   border-color: var(--accent)!important;
   color: #fff!important;
   -webkit-text-fill-color: #fff!important;
-  box-shadow: 0 1px 2px rgba(15,107,74,.24),0 12px 24px -14px rgba(15,107,74,.55)
+  box-shadow: 0 1px 2px rgba(13,59,59,.24),0 12px 24px -14px rgba(13,59,59,.55)
 }
 .cta.primary:hover {
   background: var(--accent-hi)!important;
   border-color: var(--accent-hi)!important;
   color: #fff!important;
-  box-shadow: 0 2px 4px rgba(15,107,74,.26),0 16px 32px -16px rgba(15,107,74,.6)
+  box-shadow: 0 2px 4px rgba(13,59,59,.26),0 16px 32px -16px rgba(13,59,59,.6)
 }
 .cta.primary:active {
   transform: translateY(0) scale(.985)
@@ -2251,7 +2251,7 @@ input.bigscore:focus {
 }
 .pg-b.g {
   background: var(--accent-soft);
-  border-color: rgba(15,107,74,.18);
+  border-color: rgba(13,59,59,.18);
   color: var(--accent)!important
 }
 .pg-b.y {
@@ -2371,7 +2371,7 @@ input.bigscore:focus {
   color: var(--ink-4)!important
 }
 .pg-card:hover {
-  border-color: rgba(15,107,74,.3);
+  border-color: rgba(13,59,59,.3);
   background: #fff;
   transform: translateY(-1px);
   text-decoration: none
@@ -2428,7 +2428,7 @@ input.bigscore:focus {
   color: #fff!important;
   -webkit-text-fill-color: #fff!important;
   font: 600 var(--t-sm)/1 var(--font-text);
-  box-shadow: 0 1px 2px rgba(15,107,74,.24),0 12px 24px -14px rgba(15,107,74,.5);
+  box-shadow: 0 1px 2px rgba(13,59,59,.24),0 12px 24px -14px rgba(13,59,59,.5);
   transition: transform var(--dur-1) var(--ease),background var(--dur-1)
 }
 .pg-side-cta:hover {
@@ -2704,4 +2704,37 @@ input.bigscore:focus {
 @supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
   .nav.scrolled { background-color: rgba(255,253,250,.97) !important }
   .hdr.scrolled .hdr-in { background-color: rgba(255,253,250,.97) !important }
+}
+
+/* ---------- touch glow ----------
+   Pressing anything interactive lights it from the brass accent instead of only moving
+   it. It reuses the .pressed class the scroll layer already sets, so nothing extra runs
+   on the main thread, and the transition makes it fade rather than blink off. */
+.cta,.chip,.ccard,.tile,.preset,.link,.pg-card,.nav button,.cities button {
+  transition: transform .35s var(--ease), box-shadow .4s var(--ease), border-color .4s var(--ease)
+}
+.cta.pressed,.chip.pressed,.ccard.pressed,.tile.pressed,.preset.pressed,
+.link.pressed,.pg-card.pressed,.cities button.pressed,
+.cta:active,.chip:active,.ccard:active,.tile:active,.preset:active,.pg-card:active {
+  box-shadow: 0 0 0 1px rgba(176,117,42,.4), 0 0 26px -2px rgba(176,117,42,.5), 0 16px 34px -22px rgba(13,59,59,.45);
+  border-color: rgba(176,117,42,.42)
+}
+.nav button:active svg { filter: drop-shadow(0 0 6px rgba(176,117,42,.55)) }
+
+/* A soft light that follows the pointer across the hero. */
+.hero { position: relative }
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .5s var(--ease);
+  background: radial-gradient(340px circle at var(--gx,50%) var(--gy,40%), rgba(176,117,42,.16), rgba(176,117,42,0) 62%)
+}
+.hero.lit::after { opacity: 1 }
+@media (prefers-reduced-motion: reduce) {
+  .cta.pressed,.chip.pressed,.ccard.pressed,.tile.pressed,.preset.pressed,.link.pressed,.pg-card.pressed { box-shadow: none }
+  .hero::after { display: none }
 }
