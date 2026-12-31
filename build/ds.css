@@ -26,12 +26,12 @@
   --paper: #faf7f0;
   --paper-2: #fffdf8;
   --paper-3: #f1ece1;
-  --sage-50: #e9efec;
-  --sage-100: #dde6e1;
-  --sage-200: #c6d3cd;
-  --sage-300: #a7b8b2;
-  --sage-500: #5f7a74;
-  --sage-700: #33504b;
+  --sage-50: #f0efe8;
+  --sage-100: #e7e5da;
+  --sage-200: #d5d3c6;
+  --sage-300: #b6b4a6;
+  --sage-500: #74766e;
+  --sage-700: #3d403c;
   --ink: #10201f;
   --ink-2: #2f403f;
   --ink-3: #586a68;
@@ -221,7 +221,7 @@ body {
   min-height: 100dvh;
   color: var(--ink);
   background-color: var(--paper);
-  background-image: radial-gradient(60% 42% at 8% -6%,rgba(173,192,173,.34),transparent 70%),radial-gradient(48% 36% at 96% 2%,rgba(255,255,255,.92),transparent 72%),radial-gradient(52% 40% at 92% 56%,rgba(204,216,201,.3),transparent 74%),radial-gradient(46% 38% at 4% 92%,rgba(226,219,202,.34),transparent 74%),linear-gradient(178deg,#fbf9f4 0,#faf8f3 46%,#f4f1e9 100%);
+  background-image: radial-gradient(60% 42% at 8% -6%,rgba(213,211,198,.34),transparent 70%),radial-gradient(48% 36% at 96% 2%,rgba(255,255,255,.92),transparent 72%),radial-gradient(52% 40% at 92% 56%,rgba(213,211,198,.3),transparent 74%),radial-gradient(46% 38% at 4% 92%,rgba(226,219,202,.34),transparent 74%),linear-gradient(178deg,#fbf9f4 0,#faf8f3 46%,#f4f1e9 100%);
   background-attachment: fixed;
   background-repeat: no-repeat;
   font: 400 var(--t-body)/var(--lh-body) var(--font-text);
@@ -459,7 +459,7 @@ b {
   padding: clamp(24px,4vw,56px);
   border-radius: var(--rad-5);
   border: 1px solid var(--hair);
-  background: radial-gradient(90% 120% at 88% 8%,rgba(173,192,173,.42),transparent 62%),radial-gradient(70% 90% at 6% 100%,rgba(226,219,202,.46),transparent 66%),linear-gradient(152deg,#fffdfa 0,#f7f8f1 48%,#edf1e9 100%);
+  background: radial-gradient(90% 120% at 88% 8%,rgba(213,211,198,.42),transparent 62%),radial-gradient(70% 90% at 6% 100%,rgba(226,219,202,.46),transparent 66%),linear-gradient(152deg,#fffdfa 0,#f7f8f1 48%,#edf1e9 100%);
   box-shadow: var(--sh-2)
 }
 .hero.hero-card::after {
@@ -516,7 +516,7 @@ b {
   width: 118%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 50%,rgba(13,59,59,.14),rgba(173,192,173,.2) 44%,transparent 68%);
+  background: radial-gradient(circle at 50% 50%,rgba(13,59,59,.14),rgba(213,211,198,.2) 44%,transparent 68%);
   pointer-events: none
 }
 .chart {

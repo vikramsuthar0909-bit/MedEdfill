@@ -68,11 +68,11 @@ body {
   color: var(--ink-1);
   background-color: #f4f2ec;
   background-image:
-    radial-gradient(46% 36% at 6% 4%,   rgba(150, 184, 160, .42), transparent 64%),
+    radial-gradient(46% 36% at 6% 4%,   rgba(198, 197, 184, .42), transparent 64%),
     radial-gradient(40% 32% at 96% 6%,  rgba(255, 255, 255, .90), transparent 64%),
-    radial-gradient(38% 28% at 86% 42%, rgba(164, 194, 173, .30), transparent 66%),
+    radial-gradient(38% 28% at 86% 42%, rgba(205, 203, 190, .30), transparent 66%),
     radial-gradient(34% 26% at 10% 62%, rgba(226, 220, 206, .48), transparent 66%),
-    radial-gradient(42% 32% at 90% 88%, rgba(150, 184, 160, .34), transparent 68%),
+    radial-gradient(42% 32% at 90% 88%, rgba(198, 197, 184, .34), transparent 68%),
     radial-gradient(36% 28% at 14% 96%, rgba(198, 214, 202, .36), transparent 68%),
     linear-gradient(170deg, #f8f7f3 0%, #f4f2ec 52%, #eceae2 100%);
   background-attachment: fixed;
