@@ -50,12 +50,12 @@ function emit(name, contents) {
 
 const report = [];
 
-for (const f of ['style.css', 'college.css', 'liquid.css']) {
+for (const f of ['style.css', 'college.css', 'liquid.css', 'ds.css']) {
   const src = fs.readFileSync(path.join(SITE, f), 'utf8');
   report.push({ file: f, before: Buffer.byteLength(src), after: emit(f, minifyCss(src)).bytes });
 }
 
-for (const f of ['script.js', 'data.js', 'motion.js']) {
+for (const f of ['script.js', 'data.js', 'motion.js', 'scroll.js']) {
   const src = fs.readFileSync(path.join(SITE, f), 'utf8');
   report.push({ file: f, before: Buffer.byteLength(src), after: emit(f, await minifyJs(src)).bytes });
 }
