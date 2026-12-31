@@ -106,4 +106,24 @@
       }, { passive: true });
     });
   }
+  /* ---------- 6. glass bars: turn translucent once the page moves ---------- */
+  (function () {
+    var bars = [].slice.call(doc.querySelectorAll('.hdr,.nav,.pg-top,.capsule-btn'));
+    if (!bars.length) return;
+    var on = false;
+    var apply = function () {
+      var want = (window.scrollY || doc.documentElement.scrollTop || 0) > 6;
+      if (want === on) return;
+      on = want;
+      bars.forEach(function (el) { el.classList.toggle('scrolled', want); });
+    };
+    var queued = false;
+    window.addEventListener('scroll', function () {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(function () { queued = false; apply(); });
+    }, { passive: true });
+    apply();
+  })();
+
 })();
