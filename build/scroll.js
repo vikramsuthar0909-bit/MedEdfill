@@ -140,4 +140,42 @@
     hero.addEventListener('pointerdown', set, { passive: true });
     hero.addEventListener('pointerleave', function () { hero.classList.remove('lit'); }, { passive: true });
   })();
+  /* ---------- 8. the directory opens on a shortlist ---------- */
+  (function () {
+    var list = doc.getElementById('clist');
+    if (!list) return;
+    var bar = doc.createElement('div');
+    bar.className = 'clist-more';
+    var btn = doc.createElement('button');
+    btn.type = 'button';
+    btn.textContent = 'Browse all colleges';
+    bar.appendChild(btn);
+    list.parentNode.insertBefore(bar, list.nextSibling);
+
+    var sync = function () {
+      var total = list.children.length;
+      var open = doc.body.classList.contains('list-open');
+      btn.hidden = total <= 12;
+      btn.textContent = open ? 'Show fewer' : 'Browse all ' + total + ' colleges';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var showing = doc.getElementById('c-showing');
+      if (showing && total > 12) {
+        showing.textContent = open
+          ? 'Showing all ' + total + ' colleges'
+          : 'Showing the first 12 of ' + total + ' colleges';
+      }
+    };
+
+    btn.addEventListener('click', function () {
+      var open = doc.body.classList.toggle('list-open');
+      if (!open) {
+        var top = list.getBoundingClientRect().top + window.scrollY - 90;
+        window.scrollTo({ top: top });
+      }
+      sync();
+    });
+
+    new MutationObserver(sync).observe(list, { childList: true });
+    sync();
+  })();
 })();
