@@ -1,0 +1,1334 @@
+[
+ {
+  "code": "KARAY",
+  "name": "Aarihant Ayurvedic Medical College and Research Institute",
+  "city": "Gandhinagar",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "aarihant-ayurvedic-medical-college-and-research-institute-karay",
+  "address": "Aarihant Ayurvedic Medical College and Research Institute, At post Bhoyan Rathod, Opp. Iffco Adalaj-Kalol Highway, Gandhinagar"
+ },
+ {
+  "code": "KANAY",
+  "name": "Ananya College of Ayurved Kalol Gandhinagar",
+  "city": "Kalol",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "ananya-college-of-ayurved-kalol-gandhinagar-kanay",
+  "address": "Ananya College of Ayurved, Kalol, Gandhinagar"
+ },
+ {
+  "code": "RBGAY",
+  "name": "B.G. Garaiya Ayurved College Kalipat Dist. Rajkot",
+  "city": "Rajkot",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "b-g-garaiya-ayurved-college-kalipat-dist-rajkot-rbgay",
+  "address": "B. G. Garaiya Ayurved College, Kalipat, Dist. Rajkot"
+ },
+ {
+  "code": "DBAY",
+  "name": "Bhargava Ayurveda College Dahemi Dist. Anand",
+  "city": "Anand",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "bhargava-ayurveda-college-dahemi-dist-anand-dbay",
+  "address": "Bhargava Ayurved College, Dahemi, Dist. Anand"
+ },
+ {
+  "code": "KDAY",
+  "name": "Dalia Ayurved College and Hospital, At & Post: Kanera Ta: Kheda",
+  "city": "Kheda",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "dalia-ayurved-college-and-hospital-at-post-kanera-ta-kheda-kday",
+  "address": "Dalia Ayurved College and Hospital, At & Post: Kanera Ta: Kheda, Gujarat 387540"
+ },
+ {
+  "code": "KOAY",
+  "name": "Dhanvantari Ayurved College Koydam Dist. Mahisagar",
+  "city": "Mahisagar",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "dhanvantari-ayurved-college-koydam-dist-mahisagar-koay",
+  "address": null
+ },
+ {
+  "code": "JDAY",
+  "name": "Dr.Subhash Ayurveda Research Institute, Junagadh",
+  "city": "Junagadh",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "dr-subhash-ayurveda-research-institute-junagadh-jday",
+  "address": "Dr.Subhash Ayurveda Research Institute,Dr.Subhash Road,Near Railway crossing,Junagadh-362001,Gujarat"
+ },
+ {
+  "code": "VPAY",
+  "name": "Dr.Vasant Parikh Ayurvedic Medical College Vadnagar",
+  "city": "Vadnagar",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "dr-vasant-parikh-ayurvedic-medical-college-vadnagar-vpay",
+  "address": "Dr. Vasant Parikh Ayurvedic Medical College, post Vadnagar, Dist- Mehsana"
+ },
+ {
+  "code": "EVAY",
+  "name": "Eva College of Ayurved Supedi Dist. Rajkot",
+  "city": "Rajkot",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "eva-college-of-ayurved-supedi-dist-rajkot-evay",
+  "address": "Eva College of Ayurved, Supedi, Dist. Rajkot"
+ },
+ {
+  "code": "VGAY",
+  "name": "G.J. Patel Institute of Ayurvedic Studies And Research Vallabh",
+  "city": "Vallabh Vidyanagar",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "g-j-patel-institute-of-ayurvedic-studies-and-research-vallab-vgay",
+  "address": "G J Patel Institute of Ayurvedic Studies and Research, Vallabh Vidyanagar, Anand"
+ },
+ {
+  "code": "RGLAY",
+  "name": "Global Institute of Ayurveda Tramba (Kasturbadham) Rajkot",
+  "city": "Rajkot",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "global-institute-of-ayurveda-tramba-kasturbadham-rajkot-rglay",
+  "address": "Global Institute of Ayurveda, Tramba (Kasturba dham), Rajkot"
+ },
+ {
+  "code": "GAY",
+  "name": "Gokul Ayurvedic College Siddhpur",
+  "city": "Siddhpur",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "gokul-ayurvedic-college-siddhpur-gay",
+  "address": "Gokul Ayurvedic College, Siddhpur"
+ },
+ {
+  "code": "AAY",
+  "name": "Government Akhandanand Ayurveda College Ahmedabad",
+  "city": "Ahmedabad",
+  "course": "BAMS",
+  "type": "Government",
+  "slug": "government-akhandanand-ayurveda-college-ahmedabad-aay",
+  "address": "Govt Akhandanand Ayurved College, Ahmedabad (Current Address: SMIAS Campus, Sonipur Road, Kolavada, Gandhinagar )"
+ },
+ {
+  "code": "JUNAY",
+  "name": "Government Ayurved College Junagadh",
+  "city": "Junagadh",
+  "course": "BAMS",
+  "type": "Government",
+  "slug": "government-ayurved-college-junagadh-junay",
+  "address": "Govt Ayurved College, Junagadh"
+ },
+ {
+  "code": "BAY",
+  "name": "Government Ayurveda College Vadodara",
+  "city": "Vadodara",
+  "course": "BAMS",
+  "type": "Government",
+  "slug": "government-ayurveda-college-vadodara-bay",
+  "address": "Govt Ayurved College, Vadodara"
+ },
+ {
+  "code": "VHAY",
+  "name": "Himalay Ayurved Chikitsalay and Mahavidhyala",
+  "city": "Mehsana",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "himalay-ayurved-chikitsalay-and-mahavidhyala-vhay",
+  "address": "Himalay Ayurved Chikitsalay and Mahavidhyala, at & Post: Vadasma, Ta & Dist: Mehsana"
+ },
+ {
+  "code": "RIAY",
+  "name": "Indian Institute of Ayurved Research & Hospital Rajkot",
+  "city": "Rajkot",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "indian-institute-of-ayurved-research-hospital-rajkot-riay",
+  "address": "Indian Institute of Ayurved Research & Hospital, Rajkot"
+ },
+ {
+  "code": "NAY",
+  "name": "J. S. Ayurveda Mahavidyalaya Nadiad",
+  "city": "Nadiad",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "j-s-ayurveda-mahavidyalaya-nadiad-nay",
+  "address": "J. S. Ayurveda Mahavidyalaya, Nadiad"
+ },
+ {
+  "code": "PJAY",
+  "name": "Jay Jalram Ayurvedic Medical College Shivpuri",
+  "city": "Panchmahal",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "jay-jalram-ayurvedic-medical-college-shivpuri-pjay",
+  "address": "Jay Jalaram Ayurvedic Medical College, Shivpuri, Dist. Panchamahals"
+ },
+ {
+  "code": "KJAY",
+  "name": "K J Institute of Ayurveda and Research Savli Vadodara",
+  "city": "Savli",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "k-j-institute-of-ayurveda-and-research-savli-vadodara-kjay",
+  "address": "K J Institute of Ayurveda and Research, Savli, Vadodara"
+ },
+ {
+  "code": "KAY",
+  "name": "Krishna Ayurved Medical College Vadodara",
+  "city": "Vadodara",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "krishna-ayurved-medical-college-vadodara-kay",
+  "address": null
+ },
+ {
+  "code": "LAMAY",
+  "name": "LIMBDI AYURVED MEDICAL COLLEGE AND RESEARCH CENTER",
+  "city": "Limbdi",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "limbdi-ayurved-medical-college-and-research-center-lamay",
+  "address": "Limbdi Ayurved Medical College and Research center,Limbdi,Limbdi-Dhandhuka state highway-363421"
+ },
+ {
+  "code": "PMAY",
+  "name": "Manjushree Research Institute of Ayurvedic Science Piplaj",
+  "city": "Gandhinagar",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "manjushree-research-institute-of-ayurvedic-science-piplaj-pmay",
+  "address": "Manjushree Research Institute of Ayurvedic Science, Piplaj, Dist. Gandhinagar"
+ },
+ {
+  "code": "MRAY",
+  "name": "Merchant Ayurved College At & post Basna Ta- Visnagar",
+  "city": "Visnagar",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "merchant-ayurved-college-at-post-basna-ta-visnagar-mray",
+  "address": "Merchant Ayurved College, At & post Basna, Ta- Visnagar, Dist. Mehsana"
+ },
+ {
+  "code": "DMAY",
+  "name": "Monark Ayurved Medical College & Hospital AT.& Post- Vahelal",
+  "city": "Ahmedabad",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "monark-ayurved-medical-college-hospital-at-post-vahelal-dmay",
+  "address": "Monark Ayurved Medical College & Hospital, AT.& Post- Vahelal, Naroda- Dahegam Road, Ta. Dascroi, Ahmedabad"
+ },
+ {
+  "code": "MAY",
+  "name": "Murlidhar Ayurved College Kalipat Rajkot",
+  "city": "Rajkot",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "murlidhar-ayurved-college-kalipat-rajkot-may",
+  "address": "Murlidhar Ayurved College, Kalipat, Rajkot"
+ },
+ {
+  "code": "AMAY",
+  "name": "Netra Chikitsa Ayurved College Amreli",
+  "city": "Amreli",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "netra-chikitsa-ayurved-college-amreli-amay",
+  "address": "Netra Chikitsa Ayurved College, Amreli"
+ },
+ {
+  "code": "JNLAY",
+  "name": "Noble Ayurved College and Research Institute Bamangam",
+  "city": "Junagadh",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "noble-ayurved-college-and-research-institute-bamangam-jnlay",
+  "address": "Noble Ayurved College and Research Institute, Bamangam, Junagadh"
+ },
+ {
+  "code": "VNAY",
+  "name": "Nootan Ayurvedic College & Research Center, Gandhinagar",
+  "city": "Gandhinagar",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "nootan-ayurvedic-college-research-center-gandhinagar-vnay",
+  "address": "Nootan Ayurvedic College & Research Center, Gandhinagar- Ambaji State Highway, Visnagar, Dist. Mehsana"
+ },
+ {
+  "code": "PPSAY",
+  "name": "P Savani Ayurvedic College and Hospital, Surat",
+  "city": "Surat",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "p-savani-ayurvedic-college-and-hospital-surat-ppsay",
+  "address": "P P Savani Ayurvedic College and Hospital, NH8, GETCO, Near Biltech, Village Dhamdod, At & TA: Koshambha, Surat 394125"
+ },
+ {
+  "code": "PRAY",
+  "name": "Parul Institute of Ayurved Limda Waghodia Vadodara",
+  "city": "Vadodara",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "parul-institute-of-ayurved-limda-waghodia-vadodara-pray",
+  "address": "Parul Institute of Ayurved, Limda, Waghodia, Vadodara"
+ },
+ {
+  "code": "PIARY",
+  "name": "Parul Institute of Ayurved and Research Limda Waghodia",
+  "city": "Vadodara",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "parul-institute-of-ayurved-and-research-limda-waghodia-piary",
+  "address": "Parul Institute of Ayurved and Research, Limda, Waghodia, Vadodara"
+ },
+ {
+  "code": "BPAY",
+  "name": "Pioneer Ayurvedic College & Hospital, Ajwa Nimeta Road",
+  "city": "Vadodara",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "pioneer-ayurvedic-college-hospital-ajwa-nimeta-road-bpay",
+  "address": "Pioneer Ayurvedic College & Hospital, Ajwa Nimeta Road At & Post Sayajipura, Vadodara, Gujarat"
+ },
+ {
+  "code": "RRKAY",
+  "name": "RK University Ayurvedic College & Hospital Kasturbadham",
+  "city": "Rajkot",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "rk-university-ayurvedic-college-hospital-kasturbadham-rrkay",
+  "address": "R K University Ayurvedic College & Hospital, Kasturbadham, Rajkot"
+ },
+ {
+  "code": "NSAY",
+  "name": "S. Agrawal Institute of Ayurveda Viranjali marg Gandevi road",
+  "city": "Navsari",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "s-agrawal-institute-of-ayurveda-viranjali-marg-gandevi-road-nsay",
+  "address": "S. S. Agrawal Institute of Ayurveda, Viranjali marg, Gandevi road, Navsari-396445, Gujarat"
+ },
+ {
+  "code": "MSAY",
+  "name": "Sardar Ayurved college and hospital, piludara, Mehsana",
+  "city": "Mehsana",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "sardar-ayurved-college-and-hospital-piludara-mehsana-msay",
+  "address": "Sardar Ayurved college and hospital, piludara, Mehsana, Taluka-Visnagar, Dist-Mehsana"
+ },
+ {
+  "code": "BHAY",
+  "name": "Sheth J.P. Government Ayurved College Bhavnagar",
+  "city": "Bhavnagar",
+  "course": "BAMS",
+  "type": "Government",
+  "slug": "sheth-j-p-government-ayurved-college-bhavnagar-bhay",
+  "address": "Govt Sheth J. P. Ayurved College, Bhavnagar"
+ },
+ {
+  "code": "SSAY",
+  "name": "Shiddeshwar Hanumanji Ayurved College, At Vaghada",
+  "city": "Surendranagar",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "shiddeshwar-hanumanji-ayurved-college-at-vaghada-ssay",
+  "address": "Shree Shiddeshwar Hanumanji Ayurved College, At Vaghada, Ta-Dasada, Dist. Surendranagar"
+ },
+ {
+  "code": "RMAY",
+  "name": "Shree Rasiklal Manikchandji Dhariwal Ayurved College & Hospital",
+  "city": "Valsad",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "shree-rasiklal-manikchandji-dhariwal-ayurved-college-hospita-rmay",
+  "address": "Shree Rasiklal Manikchandji Dhariwal Ayurved College & Hospital, Waghaldhara, Valsad"
+ },
+ {
+  "code": "KSAY",
+  "name": "Shree Swaminarayan Ayurvedic College Kalol",
+  "city": "Kalol",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "shree-swaminarayan-ayurvedic-college-kalol-ksay",
+  "address": "Shree Swaminarayan Ayurvedic College, Kalol"
+ },
+ {
+  "code": "LAY",
+  "name": "Shri Balahanuman Ayurveda Mahavidhyalaya Lodra",
+  "city": "Gandhinagar",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "shri-balahanuman-ayurveda-mahavidhyalaya-lodra-lay",
+  "address": "Shri Balahanuman Ayurved Mahavidhyalay, At & Post Lodra, TA-Mansa, Dist: Gandhinagar"
+ },
+ {
+  "code": "SAY",
+  "name": "Shri O. H. Nazar Ayurved College Surat",
+  "city": "Surat",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "shri-o-h-nazar-ayurved-college-surat-say",
+  "address": "Shri O. H. Nazar Ayurved Mahavidyalaya, Surat"
+ },
+ {
+  "code": "VMAY",
+  "name": "Shri V M Mehta Institute of Ayurved Gardi Vidhyapith Campus",
+  "city": "Jamnagar",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "shri-v-m-mehta-institute-of-ayurved-gardi-vidhyapith-campus-vmay",
+  "address": "Shri V. M. Mehta Institute of Ayurved, Anandpar, Dist.- Jamnagar"
+ },
+ {
+  "code": "ASAY",
+  "name": "Shridhar Atulkumar Jani Ayurvedic Medical College and Hospital",
+  "city": "Amreli",
+  "course": "BAMS",
+  "type": "Private / Trust",
+  "slug": "shridhar-atulkumar-jani-ayurvedic-medical-college-and-hospit-asay",
+  "address": "Shridhar Atulkumar Jani Ayurvedic Medical College and Hospital, Shridhar Campus, Near Balaji Hanuman Temple, Dhari Road by pass, Amreli"
+ },
+ {
+  "code": "SMAY",
+  "name": "State Model Institute of Ayurveda Sciences Kolavada",
+  "city": "Gandhinagar",
+  "course": "BAMS",
+  "type": "Government",
+  "slug": "state-model-institute-of-ayurveda-sciences-kolavada-smay",
+  "address": "State Model Institute Of Ayurveda Sciences, Kolavada, Gandhinagar"
+ },
+ {
+  "code": "AMCD",
+  "name": "A.M.C Dental College And Hospital Ahmedabad",
+  "city": "Ahmedabad",
+  "course": "BDS",
+  "type": "Municipal",
+  "slug": "a-m-c-dental-college-and-hospital-ahmedabad-amcd",
+  "address": null
+ },
+ {
+  "code": "AHD",
+  "name": "Ahmedabad Dental College And Hospital Bhadaj Ahmedabad",
+  "city": "Ahmedabad",
+  "course": "BDS",
+  "type": "Private / Trust",
+  "slug": "ahmedabad-dental-college-and-hospital-bhadaj-ahmedabad-ahd",
+  "address": null
+ },
+ {
+  "code": "AMRD",
+  "name": "College of Dental Science and Hospital Amargadh Dist. Bhavnagar",
+  "city": "Bhavnagar",
+  "course": "BDS",
+  "type": "Private / Trust",
+  "slug": "college-of-dental-science-and-hospital-amargadh-dist-bhavnag-amrd",
+  "address": null
+ },
+ {
+  "code": "BOPD",
+  "name": "College of Dental Sciences & Research Centre Bopal Manipur",
+  "city": "Ahmedabad",
+  "course": "BDS",
+  "type": "Private / Trust",
+  "slug": "college-of-dental-sciences-research-centre-bopal-manipur-bopd",
+  "address": null
+ },
+ {
+  "code": "ND",
+  "name": "Dharamsinh Desai Institute of Dental Sciences, Nadiad",
+  "city": "Nadiad",
+  "course": "BDS",
+  "type": "Private / Trust",
+  "slug": "dharamsinh-desai-institute-of-dental-sciences-nadiad-nd",
+  "address": null
+ },
+ {
+  "code": "GD",
+  "name": "Goenka Research Institute of Dental Science Piplaj Dist. Gandhinagar",
+  "city": "Gandhinagar",
+  "course": "BDS",
+  "type": "Private / Trust",
+  "slug": "goenka-research-institute-of-dental-science-piplaj-dist-gand-gd",
+  "address": null
+ },
+ {
+  "code": "AD",
+  "name": "Government Dental College And Hospital Ahmedabad",
+  "city": "Ahmedabad",
+  "course": "BDS",
+  "type": "Government",
+  "slug": "government-dental-college-and-hospital-ahmedabad-ad",
+  "address": null
+ },
+ {
+  "code": "JD",
+  "name": "Government Dental College and Hospital Jamnagar",
+  "city": "Jamnagar",
+  "course": "BDS",
+  "type": "Government",
+  "slug": "government-dental-college-and-hospital-jamnagar-jd",
+  "address": null
+ },
+ {
+  "code": "UKD",
+  "name": "Karnavati School of Dentistry Uvarsad Gandhinagar",
+  "city": "Gandhinagar",
+  "course": "BDS",
+  "type": "Private / Trust",
+  "slug": "karnavati-school-of-dentistry-uvarsad-gandhinagar-ukd",
+  "address": null
+ },
+ {
+  "code": "MPD",
+  "name": "Manubhai Patel Dental College & Hospital Vadodara",
+  "city": "Vadodara",
+  "course": "BDS",
+  "type": "Private / Trust",
+  "slug": "manubhai-patel-dental-college-hospital-vadodara-mpd",
+  "address": null
+ },
+ {
+  "code": "VD",
+  "name": "Narsinhbhai Patel Dental College & Hospital Visnagar",
+  "city": "Visnagar",
+  "course": "BDS",
+  "type": "Private / Trust",
+  "slug": "narsinhbhai-patel-dental-college-hospital-visnagar-vd",
+  "address": null
+ },
+ {
+  "code": "SD",
+  "name": "Siddhpur Dental College and Hospital Siddhpur",
+  "city": "Siddhpur",
+  "course": "BDS",
+  "type": "Private / Trust",
+  "slug": "siddhpur-dental-college-and-hospital-siddhpur-sd",
+  "address": null
+ },
+ {
+  "code": "DAMD",
+  "name": "Vaidik Dental College & Research Centre Daman",
+  "city": "Daman",
+  "course": "BDS",
+  "type": "Private / Trust",
+  "slug": "vaidik-dental-college-research-centre-daman-damd",
+  "address": null
+ },
+ {
+  "code": "TORHM",
+  "name": "AMRUT HOMOEOPATHIC MEDICAL COLLEGE AND HOSPITAL",
+  "city": "Junagadh",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "amrut-homoeopathic-medical-college-and-hospital-torhm",
+  "address": "Amrut Homoeopathic Medical College and Hospital,Khadiya- Bilkha road, PO.Toraniya, At.Khadiya, Dist.Junhagadh-362263"
+ },
+ {
+  "code": "KARHM",
+  "name": "Aarihant Homoeopathic Medical College & Research Institute",
+  "city": "Gandhinagar",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "aarihant-homoeopathic-medical-college-research-institute-karhm",
+  "address": "Aarihant Homoeopathic Medical College & Research Institut, At post Bhoyan Rathod, Opp. Iffco Adalaj-Kalol Highway, Gandhinagar"
+ },
+ {
+  "code": "RAVHM",
+  "name": "Aaryaveer Homoeopathic Medical College & Hospital Kuvadava",
+  "city": "Rajkot",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "aaryaveer-homoeopathic-medical-college-hospital-kuvadava-ravhm",
+  "address": "Aaryaveer Homoeopathic Medical College & Hospital, Kuvadava, Dist. Rajkot"
+ },
+ {
+  "code": "AHM",
+  "name": "Ahmedabad Homoeopathic Medical College Ahmedabad",
+  "city": "Ahmedabad",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "ahmedabad-homoeopathic-medical-college-ahmedabad-ahm",
+  "address": "Ahmedabad Homoeopathic Medical College, Ahmedabad"
+ },
+ {
+  "code": "ARKHM",
+  "name": "Anand Homeopathic Medical College & Research Institute Anand",
+  "city": "Anand",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "anand-homeopathic-medical-college-research-institute-anand-arkhm",
+  "address": "Anand Homoeopathy College and Research Institute, Anand"
+ },
+ {
+  "code": "KANHM",
+  "name": "Ananya College of Homoeopathy Kalol",
+  "city": "Kalol",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "ananya-college-of-homoeopathy-kalol-kanhm",
+  "address": "Ananya College of Homoeopathy, Kalol"
+ },
+ {
+  "code": "TAHM",
+  "name": "Arpit Homoeopathic Medical College, Rajkot-Morbi Highway",
+  "city": "Rajkot",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "arpit-homoeopathic-medical-college-rajkot-morbi-highway-tahm",
+  "address": "Arpit Homoeopathic Medical College, Rajkot-Morbi Highway, Hadala, Taluka; Tankara, District: Rajkot, Gujarat"
+ },
+ {
+  "code": "SARHM",
+  "name": "Arrdekta Homoeopathic Medical College & Hospital Navi Metral",
+  "city": "Sabarkantha",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "arrdekta-homoeopathic-medical-college-hospital-navi-metral-sarhm",
+  "address": "Arrdekta Homoeopathic Medical College & Hospital, Navi Metral, Sabarkantha"
+ },
+ {
+  "code": "BSVSHM",
+  "name": "Baroda Homoeopathic Medical College Vadodara",
+  "city": "Vadodara",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "baroda-homoeopathic-medical-college-vadodara-bsvshm",
+  "address": "Baroda Homoeopathic Medical College, Vadodara"
+ },
+ {
+  "code": "DBHM",
+  "name": "Bhargava Homoeopathic Medical College Vidyagram",
+  "city": "Anand",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "bhargava-homoeopathic-medical-college-vidyagram-dbhm",
+  "address": "Bhargava Homoeopathic Medical College, Vidyagram, Dist. Anand"
+ },
+ {
+  "code": "CDHM",
+  "name": "C. D. Pachchigar College of Homoeopathic Medicine and Hospital",
+  "city": "Surat",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "c-d-pachchigar-college-of-homoeopathic-medicine-and-hospital-cdhm",
+  "address": "C. D. Pachchigar College of Homoeopathic Medicine and Hospital, Surat"
+ },
+ {
+  "code": "VHM",
+  "name": "C.N.Kothari Homoeopathic Medical College And Research Centre",
+  "city": "Vyara",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "c-n-kothari-homoeopathic-medical-college-and-research-centre-vhm",
+  "address": "C. N. Kothari Homoeopathic Medical College and Research Centre, Vyara, Dist: Tapi"
+ },
+ {
+  "code": "VCHM",
+  "name": "CVM Homoeopathic Medical College and Hospital, Aribas",
+  "city": "Vallabh Vidyanagar",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "cvm-homoeopathic-medical-college-and-hospital-aribas-vchm",
+  "address": "CVM Homoeopathic Medical College and Hospital, Aribas building, Near G.J Patel Ayurvedic College, ADIT Campus, Behind GIDC, New Vallabh Vidya Nagar, Anand"
+ },
+ {
+  "code": "AVHDHM",
+  "name": "Dr. V. H. Dave Homoeopathic Medical College Anand",
+  "city": "Anand",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "dr-v-h-dave-homoeopathic-medical-college-anand-avhdhm",
+  "address": "Dr. V. H. Dave Homoeopathy College, Dairy Road, Anand"
+ },
+ {
+  "code": "MGHM",
+  "name": "Gandhinagar Homoeopathic Medical College At Mubarakpur",
+  "city": "Gandhinagar",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "gandhinagar-homoeopathic-medical-college-at-mubarakpur-mghm",
+  "address": "Gandhinagar Homoeopathic Medical College, At-Mubarakpur, Dist.Gandhinagar"
+ },
+ {
+  "code": "SGHM",
+  "name": "Gokul Homoeopathy Medical college Gokul Foundation Opp. IOC",
+  "city": "Siddhpur",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "gokul-homoeopathy-medical-college-gokul-foundation-opp-ioc-sghm",
+  "address": "Gokul Homoeopathy Medical college, Gokul Foundation, Opp. IOC Depot, State Highway No. 41, Sujanpur Patia, Dist. Patan, Gujarat"
+ },
+ {
+  "code": "DHM",
+  "name": "Government Homoeopathic Medical College and Hospital",
+  "city": "Siddhpur",
+  "course": "BHMS",
+  "type": "Government",
+  "slug": "government-homoeopathic-medical-college-and-hospital-dhm",
+  "address": "Government Homeopathic Medical College and Hospital, Dethli, Sidhpur"
+ },
+ {
+  "code": "SAVHM",
+  "name": "Gujarat Homoeopathic Medical College & Hospital Savli",
+  "city": "Savli",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "gujarat-homoeopathic-medical-college-hospital-savli-savhm",
+  "address": "Gujarat Homoeopathy College, Savli, Dist. Vadodara"
+ },
+ {
+  "code": "JNHM",
+  "name": "Jawaharlal Nehru Homoeopathic Medical College Post: Limda",
+  "city": "Vadodara",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "jawaharlal-nehru-homoeopathic-medical-college-post-limda-jnhm",
+  "address": "Jawaharlal Nehru Homoeopathic Medical College, Post: Limda, Dist: Vadodara"
+ },
+ {
+  "code": "JJHM",
+  "name": "Jay Jalaram Homoeopathic Medical College & Hospital",
+  "city": "Panchmahal",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "jay-jalaram-homoeopathic-medical-college-hospital-jjhm",
+  "address": "Jay Jalaram Homoeopathic Medical College & Hospital, At: Morva (Rena), Dist:Panchamahal"
+ },
+ {
+  "code": "RKHM",
+  "name": "Kamdar Homeopathic Medical College & Research Centre Rajkot",
+  "city": "Rajkot",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "kamdar-homeopathic-medical-college-research-centre-rajkot-rkhm",
+  "address": "Kamdar Homeopathic Medical College & Research Centre, Rajkot"
+ },
+ {
+  "code": "LRHM",
+  "name": "Lalitaben Ramniklal Shah Homoeopathy College At Anandpar",
+  "city": "Rajkot",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "lalitaben-ramniklal-shah-homoeopathy-college-at-anandpar-lrhm",
+  "address": "Lalitaben Ramniklal Shah Homoeopathy College, At- Anandpar, Dis.Jamnagar"
+ },
+ {
+  "code": "BLHM",
+  "name": "Laxmiben Homoeopathy Institute & Research Center At Bhandu",
+  "city": "Mehsana",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "laxmiben-homoeopathy-institute-research-center-at-bhandu-blhm",
+  "address": "Laxmiben Homoeopathy Institute & Research Center, At- Bhandu, Dist. Mehsana"
+ },
+ {
+  "code": "LHM",
+  "name": "Limbdi Homoeopathic Medical College And Hospital Limbdi",
+  "city": "Limbdi",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "limbdi-homoeopathic-medical-college-and-hospital-limbdi-lhm",
+  "address": "Limbdi Homoeopathic Medical College and Hospital, Limbdi, Dist: Surendranagar"
+ },
+ {
+  "code": "MMRHM",
+  "name": "Merchant Homoeopathic Medical College & Hospital Basna",
+  "city": "Visnagar",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "merchant-homoeopathic-medical-college-hospital-basna-mmrhm",
+  "address": "Merchant Homoeopathic Medical College & Hospital, Basna, Dist: Mehsana"
+ },
+ {
+  "code": "DMHM",
+  "name": "Monark Homoeopathic Medical College and Hospital",
+  "city": "Ahmedabad",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "monark-homoeopathic-medical-college-and-hospital-dmhm",
+  "address": "Monark Homoeopathic Medical College and Hospital At.& Post- Vahelal, Naroda- Dahegam Road, Ta. Dascroi, Ahmedabad"
+ },
+ {
+  "code": "NHM",
+  "name": "Noble Homoeopathic College & Research Institute Bamangam",
+  "city": "Junagadh",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "noble-homoeopathic-college-research-institute-bamangam-nhm",
+  "address": "Noble Homoeopathic College & Research Institute, Bamangam, Dist:Junagadh"
+ },
+ {
+  "code": "JNSHM",
+  "name": "Noble Star Homoeopathic College & Research Institute, Junagadh",
+  "city": "Junagadh",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "noble-star-homoeopathic-college-research-institute-junagadh-jnshm",
+  "address": "Noble Star Homoepathic College & Research Institute, Junagadh (Makhiya)"
+ },
+ {
+  "code": "VNHM",
+  "name": "Nootan Homeopathic Medical College & Hospital Visnagar",
+  "city": "Visnagar",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "nootan-homeopathic-medical-college-hospital-visnagar-vnhm",
+  "address": "Nootan Homeopathic Medical College & Hospital, Sankalchand Patel Vidyadham, Ambaji-Gandhinagar State Highway, District-Mehsana"
+ },
+ {
+  "code": "PPSHM",
+  "name": "P Savani Homoeopathic Medical College, Kosamba, Surat",
+  "city": "Surat",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "p-savani-homoeopathic-medical-college-kosamba-surat-ppshm",
+  "address": "P P Savani Homomoeopathic medical College & Hosspital, Kosamba, surat"
+ },
+ {
+  "code": "PHM",
+  "name": "Parul Institute Of Homoeopathy and Research Post. Limda",
+  "city": "Vadodara",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "parul-institute-of-homoeopathy-and-research-post-limda-phm",
+  "address": "Parul Institute of Homoeopathy and Research, Post. Limda, Dist. Vadodara"
+ },
+ {
+  "code": "BMSPHM",
+  "name": "Pioneer (M.S.Pathak) Homoeopathic Medical College & Hospital",
+  "city": "Vadodara",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "pioneer-m-s-pathak-homoeopathic-medical-college-hospital-bmsphm",
+  "address": "Pioneer Homoeopathic Medical College & Hospital, Vadodara"
+ },
+ {
+  "code": "RHM",
+  "name": "Rajkot Homoeopathic Medical College Gondal Road Rajkot",
+  "city": "Rajkot",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "rajkot-homoeopathic-medical-college-gondal-road-rajkot-rhm",
+  "address": "Rajkot Homoeopathic Medical College, Gondal Road, Rajkot"
+ },
+ {
+  "code": "SSHM",
+  "name": "S.S.Agrawal Homoeopathic Medical College & General Hospital",
+  "city": "Navsari",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "s-s-agrawal-homoeopathic-medical-college-general-hospital-sshm",
+  "address": "S. S. Agrawal Homoeopathic Medical College & General Hospital, Navsari"
+ },
+ {
+  "code": "HNHM",
+  "name": "Shree H. N. Shukla Homoeopathic Medical College & Hospital",
+  "city": "Rajkot",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "shree-h-n-shukla-homoeopathic-medical-college-hospital-hnhm",
+  "address": "Shree H. N. Shukla Homoeopathic Medical College & Hospital, Amargadh (Bhikhari), Rajkot"
+ },
+ {
+  "code": "BMLXHM",
+  "name": "Shree Mahalaxmiji Mahila Homoeopathic Medical College",
+  "city": "Vadodara",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "shree-mahalaxmiji-mahila-homoeopathic-medical-college-bmlxhm",
+  "address": "Shree Mahalaxmiji Mahila Homoeopathic Medical College & Hospital, Vadodara (For the girls only)"
+ },
+ {
+  "code": "GHM",
+  "name": "Shree Shamalaji Homoeopathic Medical College Godhra",
+  "city": "Godhra",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "shree-shamalaji-homoeopathic-medical-college-godhra-ghm",
+  "address": "Shree Shamalaji Homoeopathic Medical College, Godhra"
+ },
+ {
+  "code": "JSHM",
+  "name": "Shree Swaminarayan Gurukul Homoeopathic Medical College",
+  "city": "Jamnagar",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "shree-swaminarayan-gurukul-homoeopathic-medical-college-jshm",
+  "address": "Shree Swaminarayan Gurukul Homoeopathic Medical College, Jamnagar-Okha State high way, Near Civil airport , Naghedi, Jamnagar"
+ },
+ {
+  "code": "KSHM",
+  "name": "Shree Swaminarayan Homoeopathy College Kalol",
+  "city": "Kalol",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "shree-swaminarayan-homoeopathy-college-kalol-kshm",
+  "address": "Shree Swaminarayan Homoeopathy College, Kalol, Dist: Gandhinagar"
+ },
+ {
+  "code": "MAHM",
+  "name": "Shri Aryatej Homoeopathic Medical College Aryavart",
+  "city": "Morbi",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "shri-aryatej-homoeopathic-medical-college-aryavart-mahm",
+  "address": "Shri Aryatej Homoeopathic Medical College, Aryavart, Near Navyug Tiles, Nr. Laxminagar Village, 8-A National Highway,, Laxminagar, Morbi, Gujarat"
+ },
+ {
+  "code": "RGJHM",
+  "name": "Shri B G Garaiya Homoeopathic Medical College Kalipat",
+  "city": "Rajkot",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "shri-b-g-garaiya-homoeopathic-medical-college-kalipat-rgjhm",
+  "address": "Shri B G Garaiya Homoeopathic Medical College, Kalipat, Dist. Rajkot"
+ },
+ {
+  "code": "SPMHM",
+  "name": "Shri Sardar Patel Mahila Homeopathic Medical College, Rajkot",
+  "city": "Rajkot",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "shri-sardar-patel-mahila-homeopathic-medical-college-rajkot-spmhm",
+  "address": "Shree Sardar Patel Mahila Homoeopathic Medical College & Hospital, Morbi Road, Hadala, Rajkot (For the girls only)"
+ },
+ {
+  "code": "KHM",
+  "name": "Smt Malini Kishore Sanghvi Homoeopathic Medical College",
+  "city": "Vadodara",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "smt-malini-kishore-sanghvi-homoeopathic-medical-college-khm",
+  "address": "Smt Malini Kishore Sanghvi Homoeopathic Medical College, Miyagam Karjan, Dist:Vadodara"
+ },
+ {
+  "code": "MASHM",
+  "name": "Smt. A.J savla Homoeopathic Medical College Mehsana",
+  "city": "Mehsana",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "smt-a-j-savla-homoeopathic-medical-college-mehsana-mashm",
+  "address": "Smt. A. J. savla Homoeopathic Medical College, Mehsana"
+ },
+ {
+  "code": "AMVHM",
+  "name": "Smt. Vasantben N. Vyas Homoeopathic Medical College",
+  "city": "Amreli",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "smt-vasantben-n-vyas-homoeopathic-medical-college-amvhm",
+  "address": "Smt. Vasantben N. Vyas Homoeopathic Medical College, Jesingpara, Amreli"
+ },
+ {
+  "code": "BHHM",
+  "name": "Swami Vivekanand Homoeopathic Medical College And Hospital",
+  "city": "Bhavnagar",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "swami-vivekanand-homoeopathic-medical-college-and-hospital-bhhm",
+  "address": "Swami Vivekanand Homoeopathic Medical College and Hospital, Sidsar, Bhavnagar"
+ },
+ {
+  "code": "KVHM",
+  "name": "Valan Homeopathic Medical College and Hospital",
+  "city": "Vadodara",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "valan-homeopathic-medical-college-and-hospital-kvhm",
+  "address": "Valan Homoeopathic Medical College and Hospital, Palej Karjan Road, At & Po. :VALAN, Ta. Karjan, Dist. Vadodara, Gujarat"
+ },
+ {
+  "code": "VHSHM",
+  "name": "Vidhyadeep Homoeopathic Medical College and Research Centre",
+  "city": "Surat",
+  "course": "BHMS",
+  "type": "Private / Trust",
+  "slug": "vidhyadeep-homoeopathic-medical-college-and-research-centre-vhshm",
+  "address": "Vidhyadeep Homoeopathic Medical College and Research Centre, At & Po-Anita(Kim), Dist- Surat"
+ },
+ {
+  "code": "ANAMED",
+  "name": "Ananya College of Medicine and Research",
+  "city": "Kalol",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "ananya-college-of-medicine-and-research-anamed",
+  "address": null
+ },
+ {
+  "code": "AMED",
+  "name": "B. J Medical College Ahmedabad",
+  "city": "Ahmedabad",
+  "course": "MBBS",
+  "type": "Government",
+  "slug": "b-j-medical-college-ahmedabad-amed",
+  "address": null
+ },
+ {
+  "code": "PLMED",
+  "name": "Banas Medical College & Research Institute Palanpur",
+  "city": "Palanpur",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "banas-medical-college-research-institute-palanpur-plmed",
+  "address": null
+ },
+ {
+  "code": "BHAGMED",
+  "name": "Bhagyoday Medical College, Station Road, Kadi, District-Mehsana",
+  "city": "Kadi",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "bhagyoday-medical-college-station-road-kadi-district-mehsana-bhagmed",
+  "address": null
+ },
+ {
+  "code": "CUMED",
+  "name": "C. U. Shah Medical College Surendranagar",
+  "city": "Surendranagar",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "c-u-shah-medical-college-surendranagar-cumed",
+  "address": null
+ },
+ {
+  "code": "BHARMED",
+  "name": "Dr. Kiran C. Patel Medical College & Research Institute",
+  "city": "Bharuch",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "dr-kiran-c-patel-medical-college-research-institute-bharmed",
+  "address": null
+ },
+ {
+  "code": "MKMED",
+  "name": "Dr. M. K. Shah Medical College And Research Centre",
+  "city": "Ahmedabad",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "dr-m-k-shah-medical-college-and-research-centre-mkmed",
+  "address": null
+ },
+ {
+  "code": "NDMED",
+  "name": "Dr. N. D. Desai Faculty of Medical Science and Research Nadiad",
+  "city": "Nadiad",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "dr-n-d-desai-faculty-of-medical-science-and-research-nadiad-ndmed",
+  "address": null
+ },
+ {
+  "code": "GCSMED",
+  "name": "GCS Medical College Ahmedabad",
+  "city": "Ahmedabad",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "gcs-medical-college-ahmedabad-gcsmed",
+  "address": null
+ },
+ {
+  "code": "PATMED",
+  "name": "GMERS Medical College Dharpur Patan",
+  "city": "Patan",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-dharpur-patan-patmed",
+  "address": null
+ },
+ {
+  "code": "GMED",
+  "name": "GMERS Medical College Gandhinagar",
+  "city": "Gandhinagar",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-gandhinagar-gmed",
+  "address": null
+ },
+ {
+  "code": "GODHMED",
+  "name": "GMERS Medical College Godhra",
+  "city": "Godhra",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-godhra-godhmed",
+  "address": null
+ },
+ {
+  "code": "GOTMED",
+  "name": "GMERS Medical College Gotri Vadodara",
+  "city": "Vadodara",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-gotri-vadodara-gotmed",
+  "address": null
+ },
+ {
+  "code": "HIMMED",
+  "name": "GMERS Medical College Himmatnagar",
+  "city": "Himmatnagar",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-himmatnagar-himmed",
+  "address": null
+ },
+ {
+  "code": "JUMED",
+  "name": "GMERS Medical College Junagadh",
+  "city": "Junagadh",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-junagadh-jumed",
+  "address": null
+ },
+ {
+  "code": "MORMED",
+  "name": "GMERS Medical College Morbi",
+  "city": "Morbi",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-morbi-mormed",
+  "address": null
+ },
+ {
+  "code": "NAVMED",
+  "name": "GMERS Medical College Navsari",
+  "city": "Navsari",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-navsari-navmed",
+  "address": null
+ },
+ {
+  "code": "PORMED",
+  "name": "GMERS Medical College Porbandar",
+  "city": "Porbandar",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-porbandar-pormed",
+  "address": null
+ },
+ {
+  "code": "RAJMED",
+  "name": "GMERS Medical College Rajpipla",
+  "city": "Rajpipla",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-rajpipla-rajmed",
+  "address": null
+ },
+ {
+  "code": "SOLMED",
+  "name": "GMERS Medical College Sola Ahmedabad",
+  "city": "Ahmedabad",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-sola-ahmedabad-solmed",
+  "address": null
+ },
+ {
+  "code": "VADMED",
+  "name": "GMERS Medical College Vadnagar",
+  "city": "Vadnagar",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-vadnagar-vadmed",
+  "address": null
+ },
+ {
+  "code": "VALMED",
+  "name": "GMERS Medical College Valsad",
+  "city": "Valsad",
+  "course": "MBBS",
+  "type": "GMERS",
+  "slug": "gmers-medical-college-valsad-valmed",
+  "address": null
+ },
+ {
+  "code": "BHMED",
+  "name": "Government Medical College Bhavnagar",
+  "city": "Bhavnagar",
+  "course": "MBBS",
+  "type": "Government",
+  "slug": "government-medical-college-bhavnagar-bhmed",
+  "address": null
+ },
+ {
+  "code": "SMED",
+  "name": "Government Medical College Surat",
+  "city": "Surat",
+  "course": "MBBS",
+  "type": "Government",
+  "slug": "government-medical-college-surat-smed",
+  "address": null
+ },
+ {
+  "code": "BMED",
+  "name": "Government Medical College Vadodara",
+  "city": "Vadodara",
+  "course": "MBBS",
+  "type": "Government",
+  "slug": "government-medical-college-vadodara-bmed",
+  "address": null
+ },
+ {
+  "code": "BHUMED",
+  "name": "Gujarat Adani Institute of Medical Sciences Bhuj",
+  "city": "Bhuj",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "gujarat-adani-institute-of-medical-sciences-bhuj-bhumed",
+  "address": null
+ },
+ {
+  "code": "KIRMED",
+  "name": "Kiran Medical College Surat",
+  "city": "Surat",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "kiran-medical-college-surat-kirmed",
+  "address": null
+ },
+ {
+  "code": "NAMOMED",
+  "name": "Narendra Modi Medical College, Ahmedabad",
+  "city": "Ahmedabad",
+  "course": "MBBS",
+  "type": "Municipal",
+  "slug": "narendra-modi-medical-college-ahmedabad-namomed",
+  "address": null
+ },
+ {
+  "code": "SILMED",
+  "name": "National Modern Medical Education and research",
+  "city": "Silvassa",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "national-modern-medical-education-and-research-silmed",
+  "address": null
+ },
+ {
+  "code": "VISMED",
+  "name": "Nootan Medical College & Research Centre Visnagar",
+  "city": "Visnagar",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "nootan-medical-college-research-centre-visnagar-vismed",
+  "address": null
+ },
+ {
+  "code": "RMED",
+  "name": "Pandit Deendayal Upadhyay Medical College Rajkot",
+  "city": "Rajkot",
+  "course": "MBBS",
+  "type": "Government",
+  "slug": "pandit-deendayal-upadhyay-medical-college-rajkot-rmed",
+  "address": null
+ },
+ {
+  "code": "PRMED",
+  "name": "Parul Institute Of Medical Sciences & Research Post. Limda",
+  "city": "Vadodara",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "parul-institute-of-medical-sciences-research-post-limda-prmed",
+  "address": null
+ },
+ {
+  "code": "KMED",
+  "name": "Pramukhswami Medical College Karamsad",
+  "city": "Karamsad",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "pramukhswami-medical-college-karamsad-kmed",
+  "address": null
+ },
+ {
+  "code": "SALMED",
+  "name": "SAL Institute of Medical Sciences",
+  "city": "Ahmedabad",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "sal-institute-of-medical-sciences-salmed",
+  "address": null
+ },
+ {
+  "code": "AMRMED",
+  "name": "Shantabaa Medical College Amreli",
+  "city": "Amreli",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "shantabaa-medical-college-amreli-amrmed",
+  "address": null
+ },
+ {
+  "code": "JMED",
+  "name": "Shri M.P.Shah Government Medical College Jamnagar",
+  "city": "Jamnagar",
+  "course": "MBBS",
+  "type": "Government",
+  "slug": "shri-m-p-shah-government-medical-college-jamnagar-jmed",
+  "address": null
+ },
+ {
+  "code": "NHL",
+  "name": "Smt. NHL Municipal Medical College Ahmedabad",
+  "city": "Ahmedabad",
+  "course": "MBBS",
+  "type": "Municipal",
+  "slug": "smt-nhl-municipal-medical-college-ahmedabad-nhl",
+  "address": null
+ },
+ {
+  "code": "SMC",
+  "name": "Surat Municipal Institute of Medical Education & Research",
+  "city": "Surat",
+  "course": "MBBS",
+  "type": "Municipal",
+  "slug": "surat-municipal-institute-of-medical-education-research-smc",
+  "address": null
+ },
+ {
+  "code": "SWAMED",
+  "name": "Swaminarayan Institute of Medical Sciences & Research",
+  "city": "Kalol",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "swaminarayan-institute-of-medical-sciences-research-swamed",
+  "address": null
+ },
+ {
+  "code": "ZYMED",
+  "name": "Zydus Medical College and Hospital Dahod",
+  "city": "Dahod",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "zydus-medical-college-and-hospital-dahod-zymed",
+  "address": null
+ },
+ {
+  "code": "ESICMED",
+  "name": "ESIC Medical College, Naroda, Ahmedabad",
+  "city": "Ahmedabad",
+  "course": "MBBS",
+  "type": "Government",
+  "slug": "esic-medical-college-naroda-ahmedabad-esicmed",
+  "address": null
+ },
+ {
+  "code": "MPKBMED",
+  "name": "Matushri Prabhaben Khodabhai Boghara Medical College & Research Institute",
+  "city": "Surat",
+  "course": "MBBS",
+  "type": "Private / Trust",
+  "slug": "matushri-prabhaben-khodabhai-boghara-medical-college-researc-mpkbmed",
+  "address": null
+ }
+]
