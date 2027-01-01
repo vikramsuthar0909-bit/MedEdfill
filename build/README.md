@@ -25,18 +25,17 @@ Fee figures carry the year of their list. The lists do not state an annual or co
 `theme` on `index.html` and on all 148 college pages, and it drives the whole
 look from one set of tokens, so a colour or spacing change is made in one place.
 
-- Colour follows a 60/30/10 split: paper `#faf8f3` for the page, sage surfaces
-  for cards and wells, emerald `#0f6b4a` for actions and emphasis only.
-- Spacing is the 8-point grid (`--sp-1` 4px through `--sp-10` 96px). Every new
-  rule uses those variables; 4px is only for tight pairs inside a component.
-- Type is one scale on a 1.25 ratio, fluid from 40px to 64px at display size,
-  with Outfit for headings and Inter for text and numbers.
-- The hero is 2D: type, colour and a small SVG-free bar chart of the four
-  streams, drawn in CSS. No WebGL, nothing that delays first paint.
-- `scroll.js` adds the scroll layer: an IntersectionObserver reveal, a slow
-  drift on the hero glow, the score field's invalid state, and press feedback.
-  Everything is optional; with JavaScript off the page is complete and static,
-  and under `prefers-reduced-motion` all of it is switched off.
+- Direction: the admission ledger. Warm ruled paper `#f6f3ea`, ink `#1b2420`,
+  one deep green stamp `#14653f` for actions, the key figure and the closing-score
+  tick. No gradients, no glass, no glows.
+- Spacing is a 4px scale (`--s1` 4px through `--s10` 96px); cards 24px padding,
+  controls 44px tall, 8px radius, cards 12px.
+- Type is IBM Plex Sans for the interface and IBM Plex Mono for figures, meta
+  and the closing scores. Headings are weight 500; no uppercase labels.
+- The hero is text on the left and the stream chart on the right, drawn in CSS.
+- `scroll.js` keeps the score field's invalid state, the sticky header state and
+  the "Browse all colleges" toggle. `motion.js` only opens the quick-jump menu.
+  Everything is optional; with JavaScript off the page is complete and static.
 
 `apply_design.py` adds the link and the script to the generated pages (it is
 idempotent, so run it after any page rebuild), and `optimize.mjs` hashes both
