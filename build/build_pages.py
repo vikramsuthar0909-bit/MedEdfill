@@ -173,7 +173,7 @@ def page(c):
     sidehtml=''.join('<div class="pg-side-row"><span>%s</span>%s</div>'%(a, b if str(b).startswith('<b') else '<b>%s</b>'%b) for a,b in side)
     samehtml=''.join('<a class="pg-card" href="%s.html">%s<span>%s · %s</span></a>'%(x['slug'],E(x['name']),COURSELABEL[x['course']],E(x['city'])) for x in same)
     jsonld={"@context":"https://schema.org","@type":"CollegeOrUniversity","name":name,
-            "url":"https://vikramsuthar0909-bit.github.io/MedEdfill/college/%s.html"%c['slug'],
+            "url":"https://ink-syntax.github.io/MedEdfill/college/%s.html"%c['slug'],
             "address":{"@type":"PostalAddress","addressLocality":city,"addressRegion":"Gujarat","addressCountry":"IN"}}
     if c['address']: jsonld['address']['streetAddress']=c['address']
     return '''<!doctype html>
@@ -183,7 +183,7 @@ def page(c):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<link rel="canonical" href="https://vikramsuthar0909-bit.github.io/MedEdfill/college/{slug}.html">
+<link rel="canonical" href="https://ink-syntax.github.io/MedEdfill/college/{slug}.html">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="article">
