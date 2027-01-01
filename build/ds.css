@@ -444,26 +444,85 @@ input.bigscore:focus{outline:0;box-shadow:none;border:0}
 .foot a:hover{color:var(--accent)!important}
 .foot .copy{color:var(--ink-4)!important;letter-spacing:0}
 
-/* ---------- bottom dock ---------- */
+/* ---------- bottom dock: liquid glass ---------- */
+/* The one glass surface left in the ledger, because he asked for it. It reads
+   as a thick lens resting on the page: the paper shows through, blurred and
+   saturated; the top edge catches the light, the bottom edge turns to shade,
+   and a soft shadow lifts it clear of the page. The field stays at 72% paper
+   so the labels keep their contrast in daylight on a phone. */
 .nav{
   position:fixed;z-index:40;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);
   width:min(460px,calc(100% - 24px));padding:4px;border-radius:var(--rad-3);
-  background:var(--paper-2);border:1px solid var(--hair);box-shadow:0 8px 24px -16px rgba(27,36,32,.4);
-  -webkit-backdrop-filter:none;backdrop-filter:none
+  background-color:rgba(252,250,244,.55);
+  background-image:linear-gradient(180deg,rgba(255,255,255,.46) 0%,rgba(255,255,255,.04) 44%,rgba(236,231,217,.22) 100%);
+  border:1px solid rgba(27,36,32,.11);
+  -webkit-backdrop-filter:blur(28px) saturate(200%) brightness(1.03);
+  backdrop-filter:blur(28px) saturate(200%) brightness(1.03);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255,255,255,.95),
+    inset 0 -1.5px 0 rgba(27,36,32,.07),
+    inset 0 12px 20px -16px rgba(255,255,255,.95),
+    inset 0 -16px 24px -20px rgba(27,36,32,.07),
+    0 1px 2px rgba(27,36,32,.03),
+    0 8px 18px -10px rgba(27,36,32,.10),
+    0 18px 34px -22px rgba(27,36,32,.16),
+    0 34px 60px -36px rgba(27,36,32,.20);
+  transition:background-color var(--dur-2) var(--ease),border-color var(--dur-2) var(--ease),box-shadow var(--dur-2) var(--ease)
 }
-.nav.scrolled{background-color:var(--paper-2)!important;background-image:none!important;border-color:var(--hair)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:0 8px 24px -16px rgba(27,36,32,.4)!important}
-.nav.scrolled::after{display:none}
+/* the rim: one hairline, bright where the light lands on the top edge, turning
+   to ink where the lens turns under at the bottom, so the edge reads as
+   thickness rather than as a stroke */
+.nav::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;
+  background:linear-gradient(160deg,rgba(255,255,255,1) 0%,rgba(255,255,255,.62) 16%,rgba(255,255,255,.08) 46%,rgba(27,36,32,.10) 84%,rgba(27,36,32,.16) 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  mask-composite:exclude
+}
+.nav.scrolled{
+  background-color:rgba(252,250,244,.70);
+  border-color:rgba(27,36,32,.12);
+  -webkit-backdrop-filter:blur(30px) saturate(205%) brightness(1.03);
+  backdrop-filter:blur(30px) saturate(205%) brightness(1.03);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255,255,255,.97),
+    inset 0 -1.5px 0 rgba(27,36,32,.08),
+    inset 0 12px 20px -16px rgba(255,255,255,.95),
+    inset 0 -16px 24px -20px rgba(27,36,32,.09),
+    0 2px 3px rgba(27,36,32,.04),
+    0 10px 20px -12px rgba(27,36,32,.14),
+    0 22px 40px -24px rgba(27,36,32,.20),
+    0 38px 66px -36px rgba(27,36,32,.22)
+}
 .nav-in{position:relative;display:flex;align-items:stretch}
-.nav .ind{display:none}
+/* the lens under the tab you are on: light caught in the glass, not a colour
+   chip. script.js already moves it to the selected tab, so it slides. */
+.nav .ind{
+  display:block;position:absolute;top:3px;bottom:3px;left:0;width:0;z-index:0;border-radius:var(--rad-2);
+  background:linear-gradient(180deg,rgba(255,255,255,.58) 0%,rgba(255,255,255,.16) 100%);
+  border:1px solid rgba(255,255,255,.75);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(27,36,32,.05),0 1px 2px rgba(27,36,32,.08);
+  transition:left var(--dur-2) var(--ease),width var(--dur-2) var(--ease)
+}
 .nav button{
   position:relative;z-index:1;flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
-  padding:8px 4px;border:0;border-radius:var(--rad-2);background:none;cursor:pointer;color:var(--ink-3)!important;
+  padding:8px 4px;border:0;border-radius:var(--rad-2);background:none;cursor:pointer;color:var(--ink)!important;
   font:500 11px/1 var(--font-text);letter-spacing:0;transition:color var(--dur-1) var(--ease)
 }
 .nav button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:none}
 .nav button:hover{color:var(--ink)!important}
 .nav button[aria-selected=true]{color:var(--accent)!important;font-weight:500}
-.nav button[aria-selected=true] svg{stroke:var(--accent);stroke-width:1.5;transform:none;filter:none}
+.nav button[aria-selected=true] svg{stroke:var(--accent);stroke-width:1.6;transform:none;filter:none}
+/* nowhere to blur to: fall back to the paper itself, so the labels never sit
+   on content that moves behind them */
+@supports not ((backdrop-filter:blur(4px)) or (-webkit-backdrop-filter:blur(4px))){
+  .nav,.nav.scrolled{background-color:rgba(252,250,244,.97)}
+}
+@media (prefers-reduced-transparency:reduce){
+  .nav,.nav.scrolled{background-color:var(--paper-2);-webkit-backdrop-filter:none;backdrop-filter:none}
+  .nav .ind{background:rgba(255,255,255,.9)}
+}
 
 /* ---------- buttons ---------- */
 .cta-row{display:flex;flex-wrap:wrap;gap:var(--s3)}

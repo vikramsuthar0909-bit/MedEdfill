@@ -27,7 +27,10 @@ look from one set of tokens, so a colour or spacing change is made in one place.
 
 - Direction: the admission ledger. Warm ruled paper `#f6f3ea`, ink `#1b2420`,
   one deep green stamp `#14653f` for actions, the key figure and the closing-score
-  tick. No gradients, no glass, no glows.
+  tick. No gradients, no glass, no glows, with one exception he asked for: the
+  floating bottom dock is liquid glass - a blurred, saturated paper field with a
+  lit rim on the top edge, a shade under the bottom edge and a soft shadow. It is
+  the only glass surface in the site, and it only exists below 900px.
 - Spacing is a 4px scale (`--s1` 4px through `--s10` 96px); cards 24px padding,
   controls 44px tall, 8px radius, cards 12px.
 - Type is IBM Plex Sans for the interface and IBM Plex Mono for figures, meta
