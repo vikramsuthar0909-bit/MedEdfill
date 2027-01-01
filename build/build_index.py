@@ -43,7 +43,7 @@ h=re.sub(r'<p class="sub">Explore 40 MBBS.*?</p>',
 # 3. metrics
 h=h.replace('<div><b>146</b><span>Colleges listed</span></div>','<div><b>148</b><span>Colleges listed</span></div>',1)
 h=h.replace('<div><b>37</b><span>Gujarat cities</span></div>','<div><b>41</b><span>Gujarat cities</span></div>',1)
-h=h.replace('<div><b>2024–25</b><span>Closing scores</span></div>','<div><b>2024–26</b><span>Closing scores</span></div>',1)
+h=h.replace('<div><b>2024–25</b><span>Closing scores</span></div>','<div><b>2025–26</b><span>Closing scores</span></div>',1)
 
 # 4. meta descriptions
 old_desc=re.search(r'<meta name="description" content="([^"]*)">',h).group(1)
@@ -94,7 +94,7 @@ h=re.sub(r'\{"@type":"FAQPage","mainEntity":\[.*?\]\}', ld[len('{"@context":"htt
 # 8. disclaimer
 old_disc=h[h.index('<p>Data comes from institute-wise last rank tables'):]
 old_disc=old_disc[:old_disc.index('</div>')]
-new_disc='''<p>Cut-offs come from the ACPUGMEC institute-wise last-rank tables: MBBS and BDS for the 2024 and 2026 counselling rounds, BAMS and BHMS for 2024 and 2025. It is not All India Quota data.</p>
+new_disc='''<p>Cut-offs come from the ACPUGMEC institute-wise last-rank tables: MBBS and BDS for the 2026 counselling round, BAMS and BHMS for 2025. It is not All India Quota data.</p>
         <p>Seats, quota split and fees come from the official Gujarat intake and fee lists: medical and dental 2025-26, homoeopathy 2025-26, Ayurveda 2026-27. Those lists quote a fee by quota only, not by category, and they do not say whether the amount is annual or for the whole course, so this site shows the figure with the year of its list and claims no period. The ₹25,000 government-quota figure at state medical colleges matches the state's annual MBBS fee.</p>
         <p>Some colleges have no sanctioned intake this year: NCISM or NCH permission denied, awaited or withdrawn, or the college is missing from the current list. Their cards and pages say so, and their cut-offs are history, not availability.</p>
         <p>Closing scores shift every year with paper difficulty and seat counts. Treat results as a guide, not a guarantee of admission.</p>

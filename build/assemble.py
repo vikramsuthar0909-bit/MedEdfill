@@ -138,7 +138,7 @@ for r in out:
     if r['code']=='SILMED':
         r['notes']='No 2026 allotment published and not in the 2025-26 intake list; last figure is 2024.'
 
-doc={'source':'Gujarat ACPUGMEC institute-wise last rank (UG 2026, UG 2024) and seat intake & fee lists (2025-26, Ayurveda 2026-27)',
+doc={'source':'Gujarat ACPUGMEC institute-wise last rank (UG 2026, UG 2025) and seat intake & fee lists (2025-26, Ayurveda 2026-27)',
      'updated':'2026-12-29','colleges':out}
 json.dump(doc, open('/workspace/build/data.json','w'), indent=1, ensure_ascii=False)
 # summary

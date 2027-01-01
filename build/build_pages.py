@@ -31,9 +31,9 @@ def cutoff_tables(c, compact=False):
         by=c['quotas'][q]
         years=sorted(by,reverse=True)
         rows=[]
+        cats=c.get('cutoff_cats',{}).get(q,[])
         for cat,label in CATS:
-            any_=any(by[y].get(cat) and by[y][cat].get('score') is not None for y in years)
-            if not any_: continue
+            if cat not in cats: continue
             cells=[]
             for y in years:
                 cell=by[y].get(cat)
@@ -43,6 +43,9 @@ def cutoff_tables(c, compact=False):
                     cells.append('<td>%s</td>'%r)
                 else: cells.append('<td>–</td>')
             rows.append('<tr><td>%s</td>%s</tr>'%(E(label),''.join(cells)))
+        if not years:
+            out.append('<div class="pg-q"><h3>%s</h3><p class="fine">No cut-off figure is published for this quota in the latest round.</p></div>'%E(QLAB.get(q,q)))
+            continue
         head=''.join('<th>%s</th>'%y for y in years)
         out.append('<div class="pg-q"><h3>%s</h3><div class="pg-tw"><table class="pg-t"><thead><tr><th>Category</th>%s</tr></thead><tbody>%s</tbody></table></div></div>'%(E(QLAB.get(q,q)),head,''.join(rows)))
     return ''.join(out)

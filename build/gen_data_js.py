@@ -15,6 +15,8 @@ json.dump(doc, open('/workspace/build/data.json','w'), indent=1, ensure_ascii=Fa
 print("status counts:", {s:sum(1 for r in cols if r['status']==s) for s in ('open','pending','none')})
 print("slugs unique:", len({r['slug'] for r in cols})==len(cols))
 print("sample:", cols[0]['slug'])
-js='window.MEDEDFILL_DATA='+json.dumps(doc,ensure_ascii=False,separators=(',',':'))+';\n'
+pub=json.loads(json.dumps(doc))
+for c in pub['colleges']: c.pop('cutoff_cats',None)
+js='window.MEDEDFILL_DATA='+json.dumps(pub,ensure_ascii=False,separators=(',',':'))+';\n'
 open('/workspace/build/data.js','w').write(js)
 print("data.js bytes:", len(js))
